@@ -27,7 +27,7 @@ Read every row before deciding applicability. These areas are a minimum for cons
 
 ## Evaluate the evidence
 
-For each applicable obligation, cite the source and identify the existing check results or other approved evidence, its revision, scope and limitations. Distinguish a documented requirement from proof it was met. Report supported compliance, demonstrated deviation or insufficient evidence. A missing result is not proof of failure; an unrelated passing check is not proof of compliance. Do not include sensitive raw records in the report.
+For each applicable obligation, cite the source and identify the existing check results or other approved evidence, its revision, scope and limitations. One result can support several obligations when it demonstrates each one. Identify the specific missing evidence rather than requesting a new test per checklist row. Preserve any requirement for separate checks or sign-offs. Distinguish a documented requirement from proof it was met. Report supported compliance, demonstrated deviation or insufficient evidence. A missing result is not proof of failure; an unrelated passing check is not proof of compliance. Do not include sensitive raw records in the report.
 
 ## Return the assessment
 

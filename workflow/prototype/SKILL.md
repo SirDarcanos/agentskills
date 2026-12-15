@@ -38,6 +38,8 @@ Use synthetic/local data where adequate and permitted. Persistence, external ser
 
 ## 3. Build, execute and observe
 
+Reuse an existing probe when it answers the question. Add a case only if its result could change the decision or reveal a material limitation. Experiment cases do not automatically become permanent regression tests.
+
 Build only enough to run the planned cases, with instrumentation and safety checks needed for trustworthy observations. Keep experimental artifacts separate from production entry points unless that exact temporary integration is authorized. Record intentional simplifications rather than disguising them as completed production behavior.
 
 Execute the run command and inspect raw output or actual interactions. Record case/input, expected versus actual observation, failures, environment, elapsed time and checked artifact/source identities. For UX, distinguish direct interaction, participant feedback and untested visual assumptions; rendering alone does not establish usability. Authored scenarios, compilation or artifact creation alone are not executed evidence answering the question.

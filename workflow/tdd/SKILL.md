@@ -27,6 +27,8 @@ Only delegated work or recorded acceptance correction loads Work On's documented
 
 Inspect existing assertions and target-documented commands. Reuse or extend adequate coverage instead of duplicating it. Choose a small increment at an externally observable boundary: results, errors or effects available to its consumers. Use the project's vocabulary for examples and names. The lead may choose unit, integration or end-to-end checks according to the actual risks and environment; use controlled doubles at external boundaries when necessary.
 
+Choose the least costly reliable check that catches a distinct regression. For a confirmed bug, use the symptom as the red case. Skip variations that exercise the same rule without exposing a different failure, even if they raise coverage.
+
 Derive expected outcomes independently from the agreement or a worked example. Inspect assertions for two rejection cases:
 
 - **Tautological:** the oracle repeats the production calculation or compares a result with itself. Replace it with an independently justified outcome that can disagree with the implementation.

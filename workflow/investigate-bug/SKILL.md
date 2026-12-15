@@ -70,6 +70,8 @@ Assemble the following conversation return, usable by a later delivery or ticket
 | Acceptance/checks | Checkable regression acceptance IDs, meaningful failure sensitivity, sufficient existing/needed checks and environment; method or sequence recommendation with rationale, lead retains selection |
 | State/reuse | Reused/refreshed/stale findings and input coverage, raw evidence pointers, protected work, probe cleanup and retained-artifact disposition |
 
+For a confirmed bug, recommend a regression test that would catch the reported symptom and pass after correction. Reuse a sensitive test or extend the closest case before proposing a new one. If automation is impractical, explain why, give a repeatable check and identify remaining risk. A diagnostic probe need not become a permanent test.
+
 For unconfirmed or unresolved cases, replace ready-fix scope with **investigation-only** outcome, attempted evidence, material blocker, diagnostic acceptance and next action. Preserve supported findings without manufacturing cause or repair scope. Failed artifact cleanup or missing material readiness prevents a complete ready handoff.
 
 **Done:** every applicable field is supported or explicitly unresolved, and owned artifacts/diffs are accounted for.

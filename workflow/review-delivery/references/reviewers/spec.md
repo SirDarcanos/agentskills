@@ -12,7 +12,7 @@ Trace each in-scope outcome from its starting conditions through the actual impl
 
 ## Evidence and limits
 
-For each outcome compare the expected result with source, test assertions and available observations at the pinned revision. Identify what was executed and what rests on static reasoning. Report coverage gaps, stale evidence and unsupported claims. A test total or an author's summary cannot establish that a specific outcome works.
+For each outcome compare the expected result with source, test assertions and available observations at the pinned revision. Identify what was executed and what rests on static reasoning. Report coverage gaps, stale evidence and unsupported claims. Credit one check across multiple criteria only where its assertions establish each outcome. Name any missing observable result rather than requiring one test per criterion. A test total or an author's summary cannot establish that a specific outcome works.
 
 ## Scope and promises
 
