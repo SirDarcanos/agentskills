@@ -2,7 +2,9 @@
 
 Get one verdict from independent **Standards**, **Spec** and **Security** reviews. Security checks documented obligations against existing evidence. The report groups duplicate findings, preserves each original and identifies what needs re-review. Scope includes committed changes, staged and unstaged work, and relevant untracked files. Pinned manifests and a final freshness comparison keep old reviews from covering new work.
 
-In Pi, use `/skill:review-delivery` for uncommitted changes, `/skill:review-delivery main` for a branch comparison or `/skill:review-delivery 123` for a PR. Other runtimes can supply a commit, branch, PR or bounded handoff. The entry point accepts ordinary review requests and bounded single-change or integrated-spec handoffs; loading it does not authorize delegation. Review Delivery is the maintained review owner. Retiring an installed `code-review` copy is a separately approved migration, not an effect of invocation or a repository merge.
+By default, the skill reviews uncommitted changes. You can also specify a commit, a branch to compare against, or a pull request by number or URL. For example, “Review my changes against `main`” or “Review PR #123.”
+
+The skill also accepts bounded single-change or integrated-spec handoffs. Loading it does not authorize delegation. Review Delivery is the maintained review owner. Retiring an installed `code-review` copy is a separately approved migration, not an effect of invocation or a repository merge.
 
 ## Install
 
@@ -28,4 +30,4 @@ Request another review whenever needed. There is no round limit, even if the cal
 
 Missing independence or material scope/evidence blocks delivery acceptance. Lead self-review remains useful but is not independent review. No hosted service, model voting, installation or global command replacement is required. Reports do not imply merge or release permission.
 
-Read [SKILL.md](SKILL.md) for the procedure, [handoff](references/handoff.md) for standalone/caller inputs and dependency behavior, [scope](references/scope.md) for fingerprinting and freshness limits, [report](references/report.md) for findings, and [validation](references/validation.md) for portable local checks and behavioral trial scenarios. Keep this whole directory when copying the package. Isolated copying and helper tests verify packaging, not installed slash expansion or cross-runtime certification. No runtime adapter is claimed.
+Read [SKILL.md](SKILL.md) for the procedure, [handoff](references/handoff.md) for standalone/caller inputs and dependency behavior, [scope](references/scope.md) for fingerprinting and freshness limits, [report](references/report.md) for findings, and [validation](references/validation.md) for portable local checks and behavioral trial scenarios. Keep this whole directory when copying the package. Isolated copying and helper tests verify packaging, not how a particular runtime discovers or invokes the skill.
