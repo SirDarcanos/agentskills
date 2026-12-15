@@ -2,6 +2,8 @@
 
 Pick a skill for the job in front of you. Each link explains what it does, what it needs, and how to use it. For the short introduction, see the [project README](../README.md); for stage selection, session boundaries and shortcuts, follow the [workflow guide](workflow-guide.md).
 
+Ask for the task you want. A specialist used directly owns that task, not the next stage. In delivery, the lead checks specialist results and handles the next authorized action. Expect a plain-language explanation of outcomes and limits, with technical details available when needed. See [what to expect](../README.md#what-to-expect) for where the agent makes a choice and where it asks you.
+
 For installation, updates and migration, use the [installation guide and support matrix](installation.md). Native plugins bundle all groups; standalone/npx installations can select skills and retain editable copies. Native commands can be namespaced; translate standalone examples using that guide.
 
 ## Workflow
@@ -39,7 +41,7 @@ For installation, updates and migration, use the [installation guide and support
 
 | Skill | What it helps you do |
 | --- | --- |
-| [`setup-project`](../workflow/setup-project/) | Establish project context, agent instructions, and working conventions through an approved setup plan. |
+| [`setup-project`](../workflow/setup-project/) | Propose project guidance on who decides what and how the agent communicates. Reuse compatible guidance and apply only approved changes. |
 | [`github-repo-setup`](../workflow/github-repo-setup/) | Create or configure a GitHub repository within an approved scope. |
 | [`implementation-preflight`](../workflow/implementation-preflight/) | Check where changes belong in Git before editing, so unrelated work stays separate. |
 
