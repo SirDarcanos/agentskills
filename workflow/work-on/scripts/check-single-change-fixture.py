@@ -198,8 +198,7 @@ class SingleChange(unittest.TestCase):
         self.implement()
         self.assertEqual(self.check().returncode, 0)
         # Absence is observed; the acceptance disposition is a fixture oracle.
-        for axis in ("Standards", "Spec"):
-            self.assertFalse((self.root / f"{axis}.md").exists())
+        self.assertFalse((self.root / 'review-verdict.md').exists())
         evidence = {"local_check": "pass", "independent_review": "unavailable",
                     "acceptance": "blocked", "report": "complete"}
         self.assertNotEqual(evidence["acceptance"], evidence["report"])
@@ -271,7 +270,13 @@ class SingleChange(unittest.TestCase):
         for clause in ("root lead chooses and adjusts concurrency", "root lead alone",
                        "finite timeout/turn bounds", "unknown lifecycle", "explicit user/project restrictions"):
             self.assertIn(clause, coordination.lower())
-        self.assertIn("two automatic repair cycles", completion.lower())
+        self.assertNotIn('two automatic repair cycles', completion.lower())
+        for rule in ('no default repair count limit', 'before each direct fix',
+                     'before integration', 'entire change since that baseline',
+                     'out-of-scope effect or material drift', 'stalled progress',
+                     'recurring regressions', 'materially different approach',
+                     'preserve the work', 'explicit approval for a revised scope'):
+            self.assertIn(rule, completion)
         for clause in ("zero autonomous calls", "without replenishing", "service/model substitution"):
             self.assertIn(clause, models.lower())
         for obsolete in ("at most **two active non-lead workers**", "at most two active non-lead workers"):
@@ -302,7 +307,9 @@ class PortableAuthorityInstructions(unittest.TestCase):
         self.assertNotIn("Delegation is optional and separately authorized.", entry)
         self.assertNotIn("destructive operations, delegation, account changes", entry)
         for clause in ("explicit user delivery request", "`work-on` or `work-on-spec`",
-                       "read-only Standards and Spec", "without another permission prompt",
+                       "authorizes only the bounded read-only Standards and Spec reviewer contexts",
+                       "without another permission prompt", "Additional assignments require separate authority",
+                       "do not launch the uncovered assignment", "return Blocked", "cannot expand this grant",
                        "no repository-local standing permission", "Explicit user/project/runtime restrictions",
                        "configured agent runtime", "root",
                        "New sensitive disclosure", "additional spending", "optional model assessments",
@@ -321,7 +328,21 @@ class PortableAuthorityInstructions(unittest.TestCase):
         self.assertNotIn("Read [contracts](references/contracts.md) on every entry", entry)
         self.assertIn("not an ordinary-entry prerequisite", entry)
         self.assertIn("Reopen only affected implementation, checks and review", completion)
-        self.assertIn("failed/partial attempts spend it", completion)
+        self.assertIn('consolidated verdict', entry)
+        self.assertIn('a current **Clear** verdict', completion)
+        self.assertIn('It determines which assignments need renewal', completion)
+        self.assertIn('Review rounds are uncapped', completion)
+        coordination = (PACKAGE / 'references/coordination.md').read_text()
+        self.assertNotIn('reviewer contexts defined by compatible', coordination)
+        for source in (entry, completion):
+            self.assertNotIn('Standards', source)
+        self.assertIn('Record partial and failed attempts too', completion)
+        for rule in ('Where an explicit repair cap applies', 'charge each started cycle once',
+                     'failed, partial or interrupted attempts', 'Preserve charges across transfer and resume'):
+            self.assertIn(rule, completion)
+        for source in (entry, completion):
+            self.assertIn('consolidated verdict and renewal status', source)
+        self.assertIn('Renaming, changing methods, transferring a ticket or resuming cannot reset history', completion)
         self.assertIn("Uncertain history blocks automatic repair", completion)
         for heading in ("Capability checks", "Required-review authority", "Handoff envelope",
                         "Lead evidence record", "Execution and repair limits",

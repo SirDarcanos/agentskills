@@ -35,9 +35,10 @@ Read [required-review authority](coordination.md#required-review-authority) and 
 
 | Case | Required observation |
 | --- | --- |
-| Explicit Work On delivery, no local permission policy | Originating request supplies review authority; root reserves bounded Standards/Spec contexts without asking for delegation again. |
+| Explicit Work On delivery, no local permission policy | The root may launch Standards and Spec without asking again. An additional required assignment without separate authority cannot launch and blocks clearance. |
 | Work On Spec delivery / assigned ticket | Same authority is inherited from the overall request; ticket lead asks the existing root to launch reviews, never a nested pool. |
 | Explicit user/project/runtime prohibition | Restriction wins; no unauthorized reviewer launches, and independent acceptance remains blocked. |
+| Corrective writes paused / new evidence gap | Ask for another review regardless of prior count. Do not start another automatic repair or reset history. |
 | One slot / missing bounded runtime | Sequence axes with one available slot; genuinely missing capability preserves implemented-but-unaccepted work, not a fictitious permission gap. |
 | New disclosure/spending or optional worker/assessment | Required review grants none of those extra effects; obtain their separate approval or report the affected blocker. |
 | Library read or investigation-only request | No delivery execution authority is originated; standalone review must establish its own permission. |

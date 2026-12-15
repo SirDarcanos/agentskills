@@ -16,6 +16,8 @@ For #48 composable-delivery work, read the [shared design](docs/design/composabl
 
 For #132 session-oriented workflow work, read the [accepted ownership and transition design](docs/design/session-oriented-workflow.md), its status, caller map and reading-path evidence before changing shared guidance, prerequisites or stage boundaries. [ADR 0003](docs/adr/0003-session-oriented-project-agreement.md) records the approved ownership change. Dependent delivery still requires accepted integration and its own authority; source changes do not update installed copies.
 
+Before changing review ownership or repair stopping rules, read [ADR 0005](docs/adr/0005-delivery-review-and-repair.md) for the current decision and its limits.
+
 ## Working with skills
 
 - Before authoring or reviewing a skill package or its supporting instructions, read [the source-independence decision](docs/adr/0004-skill-package-source-independence.md). Apply its instruction-portability check to the complete shipped procedure, including maintenance references and embedded prompts; source-development evidence is not a consumer prerequisite.

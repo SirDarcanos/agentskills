@@ -16,7 +16,7 @@ Inspect actual assignment identity, scope/isolation, lifecycle and finite bounds
 
 Use the local recovery library's inspect-before-retry dispositions for each uncertain operation. In particular, inspect actual target refs, diffs/source presence and PR/merge policy evidence before retrying integration. Ancestry can establish a merge; squash/cherry-pick needs inspected content equivalence and acceptance evidence. Already applied work is recorded, never blindly reapplied. Partial/conflicting/unknown outcomes block dependent actions and retain both sides; no implicit abort/reset/cleanup.
 
-Confirm prior writers stopped or are isolated from replacement scope before reclaiming reservations. Budget and model allowance follow the unresolved cause/run, not the replacement worker, ticket name or session. Further correction after exhaustion requires an explicitly approved revised plan/budget; uncertain charge/reservation blocks dependent sends. Optional models never substitute for reconstructed facts or independent review.
+Confirm prior writers stopped or are isolated from replacement scope before reclaiming reservations. Restore the original scope, cumulative delta, attempts, outcomes and explicit limits before applying Work On's completion checks. A replacement worker, ticket name or session does not reset a stop. Model allowances stay with the run; uncertain charge/reservation blocks dependent sends. Optional models never substitute for reconstructed facts or independent review.
 
 **Done:** actual integrated effects and lifecycle are reconciled or blocked, and every proposed launch/write has exclusive ownership, current authority and preserved available allowance.
 
