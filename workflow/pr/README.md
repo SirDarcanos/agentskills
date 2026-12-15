@@ -18,9 +18,9 @@ Copy the complete package, including [MIT notice](LICENSE). Start at [SKILL.md](
 
 File inspection and existing evidence suffice for a report. Git/host tools are conditional on repository/PR actions; GitHub examples use authenticated `gh`. Discover companions through the target/runtime catalog or explicit approved source, not sibling paths:
 
-- `review-delivery` owns independent Standards/Spec review and full dirty-scope snapshots when missing review evidence must be obtained. Its absence blocks acceptance claims, not an honest report.
+- `review-delivery` owns the independent review verdict and full dirty-scope snapshots when missing review evidence must be obtained. Its absence blocks acceptance claims, not an honest report.
 - `implementation-preflight` is required before authorized branch/commit preparation, not for ordinary report drafting.
-- `work-on`'s documented conditional coordination library and existing root allocation are needed only before delegated review, not for plain reporting. Do not load its delivery procedure or universal contract for policy. Corrections return to their owner with retained checkpoint/allowance state; PR does not repair.
+- `review-delivery` resolves the conditional coordination library and existing root allocation for delivery handoffs. Standalone review and plain reporting do not require `work-on`. Do not load its delivery procedure or universal contract for policy. Corrections return to their owner with retained checkpoint/allowance state; PR does not repair.
 
 Read complete resolved entries and conditional references and check semantic compatibility. Missing/ambiguous/incompatible helpers block only their dependent route; installation, paid benchmarks and model calls are never automatic fallbacks. No worker/model service is required. Public mutation needs task/project authority and disclosure approval; publication is read back. Merge, closure, deployment, release and installed migration remain separate.
 

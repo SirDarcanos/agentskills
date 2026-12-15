@@ -1,6 +1,6 @@
 ---
 name: work-on
-description: Deliver or resume one bounded change when the user requests delivery, or consume an authorized single-change lead or investigation-and-fix handoff. Own method selection, verification, independent review and bounded repairs; stop before unrequested PR work. Not whole-spec scheduling or investigation-only work.
+description: Deliver or resume one bounded change when the user requests delivery, or consume an authorized single-change lead or investigation-and-fix handoff. Own method selection, verification, review handoff and bounded repairs; stop before unrequested PR work. Not whole-spec scheduling or investigation-only work.
 ---
 
 # Work on
@@ -47,9 +47,9 @@ Inspect each method return and raw artifacts/checks. Sequential methods retain b
 
 Read [verification](references/verification.md) completely. Map every acceptance criterion/material risk to current evidence, pin full delivered scope/supporting inputs and freeze writes. Reuse inspected raw checks only when relevant inputs are equivalent; rerun state-sensitive checks. Failed, unavailable or stale material evidence blocks acceptance immediately.
 
-Discover compatible `review-delivery`, read its complete entry and applicable references, and obtain separate independent Standards and Spec contexts against the same pinned committed/dirty scope and raw checks. Preserve original reports; lead inspection or optional model agreement cannot substitute. The root launches reviews under conditional coordination; ticket workers request them. Missing capability/restriction yields implemented-but-unaccepted work.
+Discover `review-delivery`, read its complete entry and applicable references, and request one review of the pinned committed/dirty scope. Supply agreement, exclusions, raw checks, authority, root capacity and prior checkpoint history. Require its consolidated verdict, original independent reports, grouped findings and renewal instructions. It owns reviewer selection and orchestration; the existing root executes its bounded launches under coordination. Ticket workers route the request through that root. A legacy reports-only return, missing capability or restriction leaves work implemented but unaccepted. Lead inspection or optional model agreement cannot substitute.
 
-Read [completion](references/completion.md) completely for findings, two-cycle bounded repair, renewed affected checks/review and distinct build/accept/report decisions. Preserve checkpoint/finding lineage and spent allowances across methods and resume. Exhaustion, substantive disagreement or unsafe authority stops affected correction with preserved evidence and a bounded reassessment recommendation.
+Read [completion](references/completion.md) completely for findings, progress-based repair, renewed checks/review and distinct build/accept/report decisions. Preserve checkpoint history and explicit limits across methods and resume. Request re-review whenever needed. Do not stop because of an attempt count alone. Stop affected corrections on cumulative drift from the original scope, stalled progress or another completion blocker; preserve evidence and ask for the needed decision.
 
 **Done:** current verification and independent review support the delivery decision, or explicit unverified/blocked obligations remain.
 
@@ -57,6 +57,6 @@ Read [completion](references/completion.md) completely for findings, two-cycle b
 
 Return implemented, verified, unverified, deferred and blocked scope; artifact/check/review pointers, documentation/changelog disposition, distinct gate decisions, actual branch/PR/issue state and next action. Same-session evidence may remain in conversation. User-selected persistence does not erase active owners, uncertain effects or spent allowances; preserve that safety state under project guidance without manufacturing a routine durable run report.
 
-Ordinary delivery stops here, before PR preparation or publication, even when branch/commit/push is allowed. Offer PR work as a next stage. Only when the user selects it (including an explicit compound request), discover/read compatible `pr` and pass current evidence, original reviews, gates, impact baseline and exact effects. It owns PR reporting/publication, not another delivery run. An unavailable PR companion does not block delivery status. Keep issues open until target completion policy permits closing; no merge, installation, deployment or release is implied.
+Ordinary delivery stops here, before PR preparation or publication, even when branch/commit/push is allowed. Offer PR work as a next stage. Only when the user selects it (including an explicit compound request), discover/read compatible `pr` and pass current evidence, consolidated verdict and renewal status (or explicit gaps), original reviews, gates, impact baseline and exact effects. It owns PR reporting/publication, not another delivery run. An unavailable PR companion does not block delivery status. Keep issues open until target completion policy permits closing; no merge, installation, deployment or release is implied.
 
 **Complete:** truthful delivery status, including an honest partial result when acceptance remains blocked; no automatic PR or handoff stage.

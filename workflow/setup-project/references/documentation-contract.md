@@ -11,7 +11,7 @@ Locate applicable entry-point, directory and organization rules. Map each respon
 | Context and decisions | Purpose, operating constraints, who confirms intent/consequential commitments; agents own routine engineering within scope | Product sources and affected domain records |
 | Requested effects | Allowed ordinary actions, restrictions, user-selected stages, branch and artifact-publication authority | Tracker destination/roles, settings and release procedures |
 | Safety | Preserve unrelated files, index state, modes, links and history; truthful evidence; unknown permission remains ungranted | Exact approvals for destruction, sensitive disclosure, spending, installation, credentials, merge, deployment or release |
-| Verification and review | Risk-appropriate checks; material missing/failed checks and unresolved material findings block acceptance; applicable independent Standards/Spec review; refresh affected evidence after changes | Method loops, full dirty-state review snapshots, finite repair and worker mechanics |
+| Verification and review | Risk-appropriate checks; material missing/failed checks and unresolved material findings block acceptance; applicable independent review under the project's review contract; refresh affected evidence after changes | Method loops, full dirty-state review snapshots, repair progress checks and finite worker assignments |
 | Documentation | Maintain confirmed authorized meanings and changed documentation/changelog in their authoritative homes; selective ADRs require explicit agreement/permission and preserved rationale/history | Actual glossary, ADR and release sources when used |
 | Evidence and continuation | Same-session evidence may remain in conversation; user selects persistence; active ownership, uncertain effects and spent allowances survive interruptions | Coordination, recovery or an explicitly requested handoff |
 
@@ -19,7 +19,7 @@ Common guidance also tells agents to discover needed companions, inspect complet
 
 Choose verification by meaningful failure risk and existing coverage; new checks protect distinct failures, without test quotas or blanket test-first requirements. Preserve binding security/privacy/recovery checks; propose conflicting policy changes for approval instead of ignoring them.
 
-For delivery, retain the two-cycle automatic repair ceiling per acceptance checkpoint, finding lineage and spent allowances across methods, workers and resume. The lead chooses useful concurrency subject to actual restrictions and finite assignment bounds. Reviewers remain independent, read-only and separate from authors and each other's conclusions. Keep mechanics with their procedure owners; the common agreement need not embed their algorithms.
+For delivery, use progress-based repairs without a default round limit. Preserve original scope, finding history and explicit restrictions across methods, workers and resume. Stop for stalled progress or cumulative scope drift and request a decision before expanding scope. The lead chooses useful concurrency subject to actual restrictions and finite assignment bounds. Reviewers remain independent, read-only and separate from authors and each other's conclusions. Keep mechanics with their procedure owners; the common agreement need not embed their algorithms.
 
 ## 2. Establish semantic compatibility
 

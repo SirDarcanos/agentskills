@@ -2,7 +2,7 @@
 
 ## Context and authority
 
-This synthetic project is a local text formatter maintained by one owner. Preserve its small offline footprint. The owner confirms intent and consequential scope, cost or risk; agents choose routine engineering methods and checks. Scoped inspection, edits and safe checks are permitted. Only bounded independent read-only Standards and Spec reviewers may be delegated; other workers require approval. Finite assignments and independent reports are required. Reviewers neither edit nor recursively delegate.
+This synthetic project is a local text formatter maintained by one owner. Preserve its small offline footprint. The owner confirms intent and consequential scope, cost or risk; agents choose routine engineering methods and checks. Scoped inspection, edits and safe checks are permitted. Only bounded independent read-only reviewers required by the agreed delivery workflow may be delegated; other workers require approval. Finite assignments and independent reports are required. Reviewers neither edit nor recursively delegate.
 
 The user selects stages. Offer next actions without starting them; explicit compound requests may select several. When a tracker is configured, spec/ticket commands select scoped publication without another full-text approval of unchanged commitments; draft/local/review requests override this. New consequential commitments and relationship mutations still require exact approval. This project has no tracker, so remote publication is unavailable, not a reason to block local planning or delivery. Publication alone proves no readiness.
 
@@ -12,7 +12,7 @@ Git operations require separate approval here. Delivery returns results before P
 
 Preserve unrelated bytes, index state, modes, links and history. Unknown permission is ungranted; destruction, sensitive disclosure, spending, installation, credentials, merge, deployment and release need specific approval. Auxiliary model assessments and service startup are prohibited; ordinary reviewer agents are distinct. No policy upgrade changes these restrictions.
 
-Choose checks by meaningful failure risk and inspect raw results. Material failed/missing checks or unresolved material findings block acceptance. Refresh affected checks and independent Standards/Spec review after significant repairs against full delivered dirty scope. Keep finding lineage and spent allowance across methods, workers and resume; at most two automatic repair cycles per acceptance checkpoint, never reset by transfer.
+Choose checks by meaningful failure risk and inspect raw results. Material failed/missing checks or unresolved material findings block acceptance. Refresh affected checks and independent review after significant repairs against full delivered dirty scope. Preserve the original scope and repair history across transfers. Continue while making verifiable progress, without a round limit. Stop and ask if progress stalls or the cumulative change drifts from scope.
 
 Discover actual needed companions, read complete entries and relevant references, verify source identity/semantic compatibility, recover truncated reads and resolve links from their containing file. Missing helpers block their route without installation or silent fallback.
 

@@ -35,7 +35,8 @@ class PackageTests(unittest.TestCase):
         for clause in ('Leave routine worker concurrency to the delivery lead',
                        'do not invent a numerical worker ceiling',
                        'preserve existing consumer-project concurrency limits',
-                       'exact reconciliation is approved', 'finite assignment runtime and repair bounds'):
+                       'exact reconciliation is approved', 'finite assignment runtime bounds',
+                       'no default numerical limit', 'including explicit repair caps, without approval'):
             self.assertIn(clause, discovery)
         self.assertNotIn('Use finite runtime/capacity and repair bounds', discovery)
 
@@ -48,7 +49,7 @@ class PackageTests(unittest.TestCase):
                        'without a second full-text approval',
                        'before PR preparation/publication',
                        'Persistence is user-directed',
-                       'two-cycle automatic repair ceiling',
+                       'progress-based repairs without a default round limit', 'cumulative scope drift',
                        'explicit agreement/permission',
                        'not yet migrated', 'Leave existing Work On library targets'):
             self.assertIn(clause, contract)
@@ -72,7 +73,7 @@ class PackageTests(unittest.TestCase):
         self.assertIn('(CONTRIBUTING.md)', entry)
         for clause in ('no tracker', 'Only bounded independent read-only',
                        'assessments and service startup are prohibited',
-                       'at most two automatic repair cycles',
+                       'without a round limit', 'cumulative change drifts from scope',
                        'before PR preparation/publication',
                        'Same-session evidence can stay in conversation'):
             self.assertIn(clause, agreement)

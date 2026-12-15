@@ -24,11 +24,57 @@ class ReviewContract(unittest.TestCase):
             self.assertIn(clause, handoff)
         self.assertNotIn("Read its complete entry and execution/handoff contract", handoff)
 
+    def test_roster_and_verdict_contract(self):
+        report = (PACKAGE / 'references/report.md').read_text()
+        rows = [line.split('|')[1].strip() for line in report.splitlines()
+                if line.startswith('| ')][2:]
+        self.assertEqual(rows, ['Standards', 'Spec', 'Security'])
+        security = (PACKAGE / 'references/reviewers/security.md').read_text()
+        for clause in ('existing check results', 'Missing material policy or evidence'):
+            self.assertIn(clause, security)
+        for clause in ('complete changed files', 'same cause and correction', 'every source ID',
+                       'unresolved material disagreement', 'all required reports are independent'):
+            self.assertIn(clause, report)
+        verdicts = ['**Blocked**', '**Changes required**', '**Clear**']
+        positions = [report.index(label) for label in verdicts]
+        self.assertEqual(positions, sorted(positions))
+
+    def test_complete_read_for_each_assignment(self):
+        entry = (PACKAGE / 'SKILL.md').read_text()
+        report = (PACKAGE / 'references/report.md').read_text()
+        self.assertIn('complete-read rule', entry)
+        for role in ('standards', 'spec', 'security'):
+            guide = f'reviewers/{role}.md'
+            self.assertIn(f']({guide})', report)
+            text = (PACKAGE / 'references' / guide).read_text()
+            self.assertIn('Read this entire guide before inspecting the change', text)
+            self.assertIn('../report.md#complete-read-rule', text)
+        for clause in ('first line through the end', 'consecutive ranges without gaps',
+                       'stop that assignment', 'every section and listed area',
+                       'retained reports too', 'changed guide', 'Return **Blocked**'):
+            self.assertIn(clause, report)
+
+    def test_reviews_are_not_repair_attempts(self):
+        handoff = (PACKAGE / 'references/handoff.md').read_text()
+        for clause in ('no review-round limit', 'even when corrective writes have stopped',
+                       'neither counts as a repair nor overrides a repair stop', 'individual assignments finite'):
+            self.assertIn(clause, handoff)
+
+    def test_standalone_and_renewal(self):
+        handoff = (PACKAGE / 'references/handoff.md').read_text()
+        standalone, delivery = handoff.split('**Delivery handoff:**')
+        for clause in ('No selector:', 'Commit:', 'Branch:', 'PR number or URL:',
+                       'No delivery companion is required', 'finite timeout', 'safely isolated'):
+            self.assertIn(clause, standalone)
+        for clause in ('fixed-roster grant cannot cover extra assignments',
+                       'Renew all assignments', 'Compare the current roster', 'Recompute the verdict'):
+            self.assertIn(clause, delivery)
+
     def test_independence_neutrality_and_freshness_remain(self):
         report = (PACKAGE / "references/report.md").read_text()
         scope = (PACKAGE / "references/scope.md").read_text()
         entry = (PACKAGE / "SKILL.md").read_text()
-        for clause in ("neither receives the other's conclusions", "prior reviewer verdicts",
+        for clause in ("No reviewer receives another's conclusions", "prior reviewer verdicts",
                        "ineligible", "blocking", "original axis report"):
             self.assertIn(clause.lower(), report.lower())
         self.assertIn("Newly relevant files", scope)

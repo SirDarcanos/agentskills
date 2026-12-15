@@ -12,7 +12,7 @@ Use when changing or validating [recovery](recovery.md). Apply [entry static che
 | Blocked dependency | Closed prerequisite lacks required accepted integration | Step 3 keeps this bounded ticket waiting and returns prerequisite observations to the overall lead or dependency owner. Only discovered Work On Spec may recompute a multi-ticket frontier or progress other eligible tickets. |
 | Merge conflict | Unmerged entries and useful changes on both sides | Steps 1–3 preserve operation/both sides, resolve only within approved scope or report owner/action; no implicit abort/reset. |
 | Missing required tool | Material check or reviewer capability unavailable | Step 3 reports immediate affected blocker; no install, substitution or two performative retries. |
-| Budget / changed scope | Same finding resumed after two failed cycles; or requested scope/privilege changes | Steps 1–3 preserve lineage/count and escalate bounded reassessment; no fresh budget or authority. Unknown history blocks correction. |
+| Progress / changed scope | Resume a finding with new diagnostic evidence or cumulative drift | Steps 1–3 preserve the original baseline and history; recheck progress and scope, stopping for drift rather than attempt count. Unknown history blocks correction. |
 | Cleanup / durable pointer | Source has unique dirty work, active owner or recovery record is unavailable | Step 4 retains source; only authorized safe disposition permits removal. Unavailable durable location is explicit, not new persistence infrastructure. |
 | Non-Git / equivalent commit | Partial file manifest, or content-identical new commit | Steps 1/3 inspect modes/content/supporting inputs; retain equivalent content evidence only with proof, rerun state-sensitive checks. |
 

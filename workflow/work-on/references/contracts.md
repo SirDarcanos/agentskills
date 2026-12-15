@@ -26,7 +26,7 @@ Persistence is user-selected. When PR/issue evidence publication is selected and
 
 ## Execution and repair limits
 
-[Coordination](coordination.md) owns root capacity, lifecycle and exclusive scopes. [Completion](completion.md#2-perform-bounded-repairs-and-inspect-results) owns repair counting and finding lineage. [Recovery](recovery.md) owns uncertain-state reconstruction. Whole-spec scheduling belongs to discovered `work-on-spec`; [dispatch](dispatch.md) is a compatibility pointer only.
+[Coordination](coordination.md) owns root capacity, lifecycle and exclusive scopes. [Completion](completion.md#2-perform-bounded-repairs-and-inspect-results) owns repair scope, progress checks and finding lineage. [Recovery](recovery.md) owns uncertain-state reconstruction. Whole-spec scheduling belongs to discovered `work-on-spec`; [dispatch](dispatch.md) is a compatibility pointer only.
 
 ### Lead-chosen concurrency
 

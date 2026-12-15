@@ -31,7 +31,7 @@ For installation, updates and migration, use the [installation guide and support
 | [`characterize`](../workflow/characterize/) | Add checks around existing behavior so you can spot unintended changes when updating older code. |
 | [`build-and-check`](../workflow/build-and-check/) | Make small changes and check each one before moving on, including documentation and configuration work. |
 | [`resolve-merge-conflicts`](../workflow/resolve-merge-conflicts/) | Resolve active merge/rebase conflicts within existing integration authority, preserving compatible intent and unrelated work. |
-| [`review-delivery`](../workflow/review-delivery/) | Get independent reviews of whether changes follow project rules and deliver what was agreed. |
+| [`review-delivery`](../workflow/review-delivery/) | Get one verdict from independent reviews of project standards, agreed behavior and documented security requirements. |
 | [`pr`](../workflow/pr/) | Explicitly request a PR report or publication after inspecting delivery; reuse current evidence without restarting delivery. Merge remains separate. |
 | [`handoff`](../workflow/handoff/) | Carry one task into another session with a purpose-specific document, existing artifact references, and clear approval boundaries. |
 

@@ -138,7 +138,7 @@ class Coordination(unittest.TestCase):
         self.assertEqual({owner["id"] for owner in self.ledger["active"]}, set("BCD"))
         # Independent read-only axes are root assignments, not a worker-side pool.
         self.ledger["active"] = [{"id": axis, "scope": {"reviewed.py"}, "status": "read-only"}
-                                 for axis in ("Standards", "Spec")]
+                                 for axis in ("review-a", "review-b")]
         self.ledger["concurrency"] = {"selected": 4, "reason": "review plus unrelated ready work"}
         for ticket in ("B", "D"):
             self.assertEqual(self.assess_start(ticket, self.owned[ticket], lead_choice=4), "started")
@@ -196,14 +196,14 @@ class Coordination(unittest.TestCase):
         self.assertEqual(before, self.git("rev-list", "--count", "main"))
         self.assertEqual(self.protected, self.sentinel())
 
-    def test_resume_preserves_exhausted_lineage_and_unknown_usage(self):
+    def test_resume_preserves_attempt_history_and_unknown_usage(self):
         self.init_target()
         self.put("ledger.json", json.dumps(self.ledger, sort_keys=True))
         retained = json.loads((self.root / "ledger.json").read_text())
         self.assertEqual(retained, self.ledger)
         finding = retained["checkpoints"]["local-A"]
         self.assertEqual(finding["spent"], 2)
-        # Moving the same cause into aggregate reporting cannot create a new allowance.
+        # A transfer retains attempt history; count alone does not stop repairs.
         report = {"aggregate_finding": finding, "root": retained["run"]}
         self.assertEqual(report["aggregate_finding"]["spent"], 2)
         self.assertTrue(retained["model"]["unknown_charge"])
@@ -306,6 +306,12 @@ class Coordination(unittest.TestCase):
         self.assertIn("review does not stop unrelated implementation", dispatch)
         self.assertNotIn("shared ceiling", entry)
         self.assertIn("local ticket passes do not establish", entry)
+        prerequisites = entry.split('## 1.', 1)[0]
+        for rule in ('before dispatch', 'progress-based repair and cumulative scope checks',
+                     'without a default attempt cap', 'consolidated verdict with original reports',
+                     'block dispatch if an older companion lacks these capabilities'):
+            self.assertIn(rule, prerequisites)
+        self.assertIn('consolidated verdict and renewal status', entry)
         self.assertIn("relocating an unresolved local cause cannot reset", aggregate)
         self.assertIn("not the old launch list", recovery)
         self.assertIn("no implicit abort/reset/cleanup", recovery)
