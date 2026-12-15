@@ -16,6 +16,10 @@ npx skills add SirDarcanos/agentskills --skill review-delivery
 
 Alternatively, copy or link this entire directory, including its [MIT notice](LICENSE), into your runtime's discovery path. Inspect colliding installations before replacement. No sibling `work-on` directory or legacy review command is required. Callers discover the package, read its complete entry point and selected references, and check semantic compatibility rather than relying on a name or version string. Record the resolved source/revision and recheck when it changes. Repository merges do not update separately copied installations.
 
+## Reviewer guides
+
+Each reviewer must read their entire assigned guide before deciding what applies: [Standards](references/reviewers/standards.md), [Spec](references/reviewers/spec.md) or [Security](references/reviewers/security.md). The lead checks the report against the guide. Missing or incomplete coverage blocks the verdict from clearing.
+
 ## Requirements and limits
 
 Consume the target project's meaningful agreement and relevant instructions, independent of filenames or Setup origin. Missing common authority/safety/verification guidance gets a specific reconciliation recommendation, not automatic setup. Ordinary same-session reports may stay in conversation; persistence is user-selected. Active ownership, uncertain operations and spent allowances still require safe accounting.

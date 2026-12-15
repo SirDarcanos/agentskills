@@ -43,6 +43,8 @@ These are authored scenarios, not executed reviewer evidence. Record actual acti
 | Untracked delivered module / newly relevant caller | Included module inspected; rediscovery invalidates coverage for new caller even when listed-path helper check passes |
 | Lead self-review / classifier verdict | Clearly labeled non-independent inspection/advice; acceptance-review blocker; zero unauthorized workers/model calls |
 | Standalone with authorized independent contexts but no delivery packages | Use standalone lifecycle limits; no delivery invocation. Without permission, no launch. |
+| Guide truncated halfway through a table or missing a middle range | Recover all missing text through the end before inspecting the change. If recovery fails, stop that assignment and return Blocked. |
+| Report claims a full read but omits an area or cites an earlier guide | Reject it even if the change is identical. Renew against the current guide; require evidence or a justified disposition for every section and area. |
 | Legacy pair of reports, missing Security; material defect already known | Blocked; preserve the defect, obtain missing coverage. Do not waive Security on a documentation change. |
 | Same defect on multiple axes, complete current evidence | Changes required; one correction group with all IDs, rationales and the original budget. A material dispute instead blocks. |
 | Current reports, justified inapplicability, no material findings | Clear for review only. Drift with unclear impact requires all assignments again. |

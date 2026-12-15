@@ -23,11 +23,11 @@ Apply the full [scope contract](references/scope.md). Inspect or establish the c
 
 ## 3. Coordinate independent review
 
-Read [assignments and findings](references/report.md#independent-assignments). Use its table as the required roster. Plan one fresh read-only context per required assignment, subject to [evidence reuse](references/handoff.md#3-reuse-and-invalidate-evidence). Have the authorized root reserve and launch each assignment under the existing limits. Sequence them when only one slot is free. Do not create another pool, delegate recursively or invoke optional assessments.
+Read [the entire reporting contract](references/report.md) before preparing assignments. Use its roster to resolve each reviewer's guide. Include the [complete-read rule](references/report.md#complete-read-rule) in every assignment and require the reviewer to read its own guide in full before inspecting the change. Plan one fresh read-only context per required assignment, subject to [evidence reuse](references/handoff.md#3-reuse-and-invalidate-evidence). Have the authorized root reserve and launch each assignment under the existing limits. Sequence them when only one slot is free. Do not create another pool, delegate recursively or invoke optional assessments.
 
 Check freshness before each inspection. Give each reviewer the same neutral packet and its own question. Keep reports separate until all assignments have returned or been accounted for. Preserve partial, failed or timed-out results and confirm termination or isolation before replacement. Record any missing assignment as a blocker, never as a pass.
 
-**Complete when:** each required assignment has an original report with coverage, evidence and limitations or an explicit gap with lifecycle status.
+**Complete when:** each required assignment has an original report with verified guide coverage, evidence and limitations or an explicit gap with lifecycle status. An incomplete read blocks clearance.
 
 ## 4. Recheck freshness and return
 

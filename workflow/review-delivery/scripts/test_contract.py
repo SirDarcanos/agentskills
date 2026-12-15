@@ -29,13 +29,30 @@ class ReviewContract(unittest.TestCase):
         rows = [line.split('|')[1].strip() for line in report.splitlines()
                 if line.startswith('| ')][2:]
         self.assertEqual(rows, ['Standards', 'Spec', 'Security'])
-        for clause in ('existing check results', 'Missing material policy or evidence',
-                       'complete changed files', 'same cause and correction', 'every source ID',
+        security = (PACKAGE / 'references/reviewers/security.md').read_text()
+        for clause in ('existing check results', 'Missing material policy or evidence'):
+            self.assertIn(clause, security)
+        for clause in ('complete changed files', 'same cause and correction', 'every source ID',
                        'unresolved material disagreement', 'all required reports are independent'):
             self.assertIn(clause, report)
         verdicts = ['**Blocked**', '**Changes required**', '**Clear**']
         positions = [report.index(label) for label in verdicts]
         self.assertEqual(positions, sorted(positions))
+
+    def test_complete_read_for_each_assignment(self):
+        entry = (PACKAGE / 'SKILL.md').read_text()
+        report = (PACKAGE / 'references/report.md').read_text()
+        self.assertIn('complete-read rule', entry)
+        for role in ('standards', 'spec', 'security'):
+            guide = f'reviewers/{role}.md'
+            self.assertIn(f']({guide})', report)
+            text = (PACKAGE / 'references' / guide).read_text()
+            self.assertIn('Read this entire guide before inspecting the change', text)
+            self.assertIn('../report.md#complete-read-rule', text)
+        for clause in ('first line through the end', 'consecutive ranges without gaps',
+                       'stop that assignment', 'every section and listed area',
+                       'retained reports too', 'changed guide', 'Return **Blocked**'):
+            self.assertIn(clause, report)
 
     def test_reviews_are_not_repair_attempts(self):
         handoff = (PACKAGE / 'references/handoff.md').read_text()

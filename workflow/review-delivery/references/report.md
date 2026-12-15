@@ -10,11 +10,19 @@ After the [handoff checks](handoff.md), record each reviewer's identity/context,
 
 **Packet complete when:** every assignment has independently inspectable neutral evidence and explicit boundaries, or the gate is blocked. The following table defines the required roster:
 
-| Axis | Required challenge |
+| Axis | Required guide |
 | --- | --- |
-| Standards | Apply actual runtime, project and directory rules. Check correctness, failure handling, regressions, integration, ownership, unnecessary complexity, duplication and demonstrable performance costs. Inspect documentation, changelog and release classification. Distinguish binding conventions from personal preferences. |
-| Spec | Trace every in-scope acceptance ID or brief outcome to delivered behavior and actual evidence, including failure paths and integration risks. Inspect sources and assertions, not totals. Identify missing behavior, unsupported claims, scope creep and conflicting documentation. Distinguish approved exclusions from defects. |
-| Security | Map applicable documented security, privacy and data-handling requirements to the change and existing check results. Cite each obligation and evidence of compliance, deviation or missing proof. If none apply, explain why from policy and scope. Missing material policy or evidence is a gap, not an exemption. This is a compliance review, not vulnerability discovery or active testing. |
+| Standards | [Project rules, correctness and integration](reviewers/standards.md) |
+| Spec | [Agreed behavior and acceptance evidence](reviewers/spec.md) |
+| Security | [Security and privacy compliance](reviewers/security.md) |
+
+## Complete-read rule
+
+1. **Lead:** resolve the assigned guide from the roster relative to this file. Supply its exact path or complete contents, version or digest, this rule and the common review and finding instructions. Include the guide in the authorized reading boundary. Reviewers need only their own guide, not the other reviewers' guides.
+2. **Reviewer:** before inspecting the change, read the assigned guide from the first line through the end, including every section, table row, exception and final instruction. Do not skim, search for selected passages or substitute a summary, prior session or another agent's reading. Decide applicability only after reading the entire guide.
+3. **Recover omissions:** if output is truncated, retrieve the missing text using retained output or consecutive ranges without gaps until the end is confirmed. If the file changed during reading, restart with the current version. If any part remains unavailable, stop that assignment and identify the unread portion. Do not issue a pass.
+4. **Show coverage:** in the original report record the guide identity, how the complete read was established (full output or ranges through the end), and the disposition of every section and listed area: evidence reviewed, gap or reason not applicable. A bare assertion that the guide was read is insufficient.
+5. **Lead:** compare that record with the actual guide, available read evidence and section and area coverage before counting the report. Apply this to retained reports too. Missing or unverifiable coverage, an omitted section or a changed guide makes the affected report ineligible. Return **Blocked** until renewed from a complete read. A new assignment always reads its guide again.
 
 Each reviewer reads complete changed files in scope (prior content for deletions), not just diff hunks, plus relevant unchanged callers, interfaces, tests and documentation. For non-text artifacts inspect appropriate metadata or equivalent evidence. Focus on effects introduced or exposed by the change; distinguish unrelated baseline issues from unmet binding obligations. Verify assumptions or name uncertainty instead of reporting speculation. Any reviewer may raise cross-cutting issues. Missing material input, access, coverage or checks remain explicit gaps. No findings means none in the stated inspected scope, not proof of correctness.
 
@@ -50,7 +58,7 @@ Snapshot: record pointer; base/HEAD or non-Git manifest; included paths/support
 Independence: reviewer/context per axis; author relationship; authority and bounds
 Coordination: root, capacity, lifecycle, retained checkpoints and applicable library
 Freshness: initial/per-review/final comparisons; discovery and input results
-Coverage per assignment: files, rules/criteria, checks, findings, gaps and justified exclusions
+Coverage per assignment: guide identity and complete-read evidence, sections and areas, files, rules/criteria, checks, findings, gaps and justified exclusions
 Consolidated findings: group, source IDs, evidence, impact, disagreement and correction
 Documentation: authoritative docs/changelog/impact policy; updates or justified no-change
 Artifacts: original axis report locations; changed target artifacts (none for read-only review)
