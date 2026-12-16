@@ -15,7 +15,7 @@ For package changes or validation, read [validation](references/validation.md). 
 
 Reuse applicable project guidance and relevant context/authority pointers once per context, including directory/runtime restrictions. Check decision/effect authority, safety, verification/review, documentation and continuation responsibilities. Direct and bounded use accept equivalent layouts. Missing/conflicting common guidance blocks dependent work: name the gap and recommend explicit setup/reconciliation without starting it or inventing policy. Conditional gaps block only that capability.
 
-Identify the intended observable increment, acceptance references, exclusions, affected code/callers/checks and protected files/interfaces. Reuse supplied analysis or reproduction evidence after checking current deciding inputs, including dirty content. Resolve consequential behavior gaps with their owner; the caller chooses routine seams and test strategy.
+Identify the intended observable increment, acceptance references, exclusions, affected code/callers/checks and protected files/interfaces. Reuse supplied analysis or reproduction evidence after checking current deciding inputs, including dirty content. Choose routine check boundaries and test strategy within the assignment. Check prior answers and authorized sources first. If a behavior, scope, significant risk or permission decision remains, explain who is affected, recommend a course and its trade-off, and request the exact decision before dependent work.
 
 Use compatible `implementation-preflight` before Git writes, or inspect a current supplied result for the same scope/state; outside Git retain a before/after manifest. Actual meaning/decision-record changes use discovered `domain-modeling`; reading definitions alone needs no invocation. Missing/incompatible companions block their dependent route.
 
@@ -64,7 +64,9 @@ Restore green before proceeding. Record the refactor and before/after evidence. 
 
 Inspect the local diff and protected work; maintain affected documentation under the project agreement. Identify changed artifacts and deciding inputs, including dirty content/modes/link targets, for evidence refresh.
 
-Return **complete**, **partial** or **blocked**, with:
+In direct updates, failures and completion, explain what behavior was shown to be wrong before the fix, what now works, and what failed or remains unchecked. If a tool failure prevented the test from reaching the behavior, say what is still unproven and recommend the next action. Explain necessary terms and give technical detail when requested.
+
+Return the full evidence to the lead for a handoff, or keep it available alongside the direct result. Return **complete**, **partial** or **blocked**, with:
 
 - Implemented behavior and acceptance/risk mapping; deferred/excluded scope.
 - Red failure cause, green and refactor commands/results, environment and state identities; reused coverage/evidence and rejected-check dispositions.

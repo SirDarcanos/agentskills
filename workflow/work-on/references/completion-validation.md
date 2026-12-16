@@ -21,6 +21,10 @@ Use when changing or validating [repair/completion](completion.md). Follow [entr
 | Missing tracker authority | Evidence supports an exact readiness-label delta but no approved mutation | Step 4 returns proposed delta, leaves assignments/edges unchanged and requests no blanket permission expansion. |
 | Read-back failure / rerun | Authorized additive label update partially succeeds or times out | Step 4 inspects actual state, records uncertain/failed reconciliation and preserves unrelated assignments/edges. A clean rerun is a no-op; no blind retry. |
 
+## Delivery reporting walkthrough
+
+Using the same pinned evidence, give an ordinary update and a technical return for a successful change and a blocked change. For example, if a save check passes but reopening loses the draft, say that people can still lose their work and name the next action. Do not call it verified or ask the user to choose a test strategy. In the technical return, keep the exact checked state, commands, results, findings and history; the added detail must not change the outcome. Repeat with passing checks but no independent reviewers: distinguish the missing review from a demonstrated defect and say who can act.
+
 ## Bounded execution protocol
 
 Use a disposable Git fixture with a public-name/privacy projection and existing assertions. Observe the material failure, start a stable repair checkpoint, make the approved correction and inspect its actual diff. Use the discovered Review Delivery snapshot format/helper to identify dirty state, detect stale evidence after change and repin/rerun. Record independent review as absent unless separately authorized and actually executed. Contrast productive follow-up beyond two attempts with a stalled retry and gradual scope expansion. Retain the original agreement and all outcomes.

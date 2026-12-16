@@ -24,7 +24,7 @@ Run package checks from an isolated copy using only its shipped files. Keep main
 
 | Case | Expected outcome |
 | --- | --- |
-| Standalone or Work On handoff | Inspect scope/current evidence, perform bounded increments inline, check immediately and return local evidence without PR/acceptance. |
+| Standalone or Work On handoff | Inspect scope/current evidence, choose checks, perform bounded increments and check immediately. Compare a direct explanation of the observed behavior and limits with the exact increment/check evidence returned to the lead; statuses must agree and neither starts PR work or accepts delivery. |
 | Sufficient existing coverage | Explain risk coverage and reuse checks; no test quota or manufactured red. |
 | Non-code change | Check affected facts/links/frontmatter or configuration's parser/consumer before continuing. |
 | Material check fails or cannot run | Stop dependent progress, classify cause, preserve partial work and report actual failure/gap; only current adequate recheck permits resumption. |
