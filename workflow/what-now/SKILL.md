@@ -14,7 +14,7 @@ Proceed only when the user specifically invokes `what-now`, by name, slash comma
 
 Identify the user's goal, progress and the stage they're considering from the request and prior answers. Inspect the available context in step 2 before asking about an unresolved choice.
 
-**Complete when:** explicit user invocation is established and the question to advise on is clear, or this procedure has stopped without routing the request.
+**Complete when:** explicit user invocation is established and you have identified what is known so far, even if the goal is still broad. Continue to inspection before asking for clarification. Without explicit invocation, stop without routing the request.
 
 ## 2. Inspect context and installed candidates
 

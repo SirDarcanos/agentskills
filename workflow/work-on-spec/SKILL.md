@@ -15,7 +15,7 @@ Discover compatible `work-on`, read its complete entry and record source/revisio
 
 Multi-ticket execution requires authorized bounded writable Work On ticket assignments, exclusive isolation, lifecycle inspection and separately inspectable results. An inspect-only delegate cannot implement tickets. Without that capability/permission, return inspected graph/planning progress with execution blocked; do not silently substitute direct whole-spec building. Use coordination's lead-chosen concurrency with rolling scheduling rather than fixed ticket batches. Ticket leads request workers/reviews/model allocations from this root, never another pool. Required read-only review uses Work On's documented review authority; optional implementation delegation remains separately authorized.
 
-From the first update, explain which part of the promised behavior is affected, what is waiting and what you can continue. If a capability is missing, say what it prevents and recommend the smallest useful next step. Explain necessary terms and give technical detail when requested.
+From the first update, explain which part of the promised behavior is affected, what is waiting and what you can continue. If a capability is missing, say what it prevents and recommend the smallest useful next step. Explain necessary terms and give technical detail when requested. If the user or project agreement asks to participate in a technical choice, recommend an approach and explain the trade-off before deciding together. Pass that preference to affected ticket leads and handle the conversation yourself. Otherwise, make routine decisions without a questionnaire.
 
 For package changes or validation, read [validation](references/validation.md).
 
