@@ -50,7 +50,7 @@ Use `work-on` for one bounded change and `work-on-spec` for delivery across a sp
 
 For a small clear request, go directly to `work-on`. A spec or ticket hierarchy is not required merely to edit a small thing. Standalone research, analysis, prototypes and reviews also remain available within their own scope.
 
-Delivery should preserve unrelated work, perform relevant checks and applicable independent Standards/Spec review, and report what is implemented, verified and blocked. Missing material verification prevents an acceptance-ready claim, even when other checks pass. Completion creates no PR or handoff automatically.
+Delivery should preserve unrelated work, perform relevant checks and obtain the [required independent reviews](../workflow/review-delivery/references/report.md#independent-assignments). Check [permission for each assignment](../workflow/work-on/references/coordination.md#required-review-authority); a missing permission blocks clearance. Report what is implemented, verified and blocked. Missing material verification prevents an acceptance-ready claim, even when other checks pass. Completion creates no PR or handoff automatically.
 
 ## 4. Diagnose bugs, then select repair or tickets
 
@@ -109,4 +109,4 @@ Source merges do not refresh installed copies. Follow the [client-specific updat
 
 ## Evidence and limits
 
-See the [session-workflow validation map](validation/session-workflow/README.md) for reproducible offline checks, instruction-reading comparisons and behavioral routes that still need observation. Static assertions and fixtures do not certify every agent runtime or prove that an agent follows these boundaries.
+See the [session-workflow validation map](validation/session-workflow/README.md) for reproducible offline checks, instruction-reading comparisons and behavioral routes that still need observation. The [technical leadership validation map](validation/technical-leadership/README.md) covers plain-language and technical collaboration cases across the collection. Static assertions and fixtures do not certify every agent runtime or prove that an agent follows these boundaries.

@@ -66,6 +66,7 @@ Optional specialist tools for evidence-backed judgments or building model-powere
 | [`ask-clef`](../models/ask-clef/) | Ask local Clef to assess a specific question against supplied evidence. |
 | [`ask-clef-flash`](../models/ask-clef-flash/) | Ask local Clef Flash for an evidence-backed assessment. |
 | [`ask-nimble`](../models/ask-nimble/) | Ask local Nimble to judge a specific question against supplied evidence. |
+| [`ask-pplx`](../models/ask-pplx/) | Ask local Perplexity Decider to assess supplied text or images, not search the web. |
 | [`ask-jev`](../models/ask-jev/) | Use hosted Jev for an evidence-backed assessment, within approved data-sharing and spending limits. |
 | [`build-with-nimble`](../models/build-with-nimble/) | Build features such as routing, ranking, and verification with Nimble through Ollama. |
 
