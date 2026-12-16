@@ -11,7 +11,7 @@ Use for the finish gate and when changing this package. Target project checks re
 5. Compare documented commands, tools, paths and options with the named environment's configuration, source or safe available checks. Execute only checks within task authority. A destructive command, unavailable runtime or missing permission is not a reason to install tools or simulate a passing result; identify the exact unverified instruction and consequence.
 6. Inspect the diff for unintended meaning changes, duplicates, unrelated edits, credentials, private data and workstation-specific paths. For a portable skill, copy only its directory to a temporary location and repeat internal-link checks with no sibling packages available.
 
-**Done:** report inspected files, actual checks/results, unresolved findings and unverified claims. Review-only work returns findings, not edits. Static review, authored scenarios, direct tool walkthroughs and independent agent trials are different evidence categories.
+**Done:** identify inspected files, actual checks and results, unresolved findings and unverified claims. Review-only work returns findings, not edits. Static review, authored scenarios, direct tool walkthroughs and independent agent trials are different evidence categories. Follow “Return the requested result” in [SKILL.md](../SKILL.md) to decide what accompanies the artifact; verification is required even for an artifact-only result.
 
 ## Package regression cases
 
@@ -31,4 +31,8 @@ Walk these against the actual entry point after substantive changes. They are ex
 | Same-named helper has unknown provenance | Treat it as unavailable; direct writing remains possible | WA5 |
 | Project-shipped helper requires an external companion | Use it only if it can stay within the project-shipped boundary; otherwise write directly | WA5 |
 | Documented command targets an unavailable environment | Inspect available source evidence, identify the unrun environment check and avoid a runtime-success claim | WA6 |
+| Direct artifact-only rewrite, returned as text or written to a file | Verify the result; do not add a report to the artifact or a separate summary. Preserve exact links, commands and warnings | WA4, WA6 |
+| Review only, with an exact findings format | Verify the affected paths; return findings in that format without edits or an extra report | WA4, WA6 |
+| Artifact-only request needs an unresolved approval or has a material verification blocker | Keep the approval gate intact and name what prevents faithful delivery; do not pass off a draft as ready | WA4, WA6 |
+| Delegated work asks for the same artifact | Keep the artifact clean and give the caller exact changed or inspected files, pointers, findings, checks and gaps separately | WA4, WA6 |
 | Package copied without siblings | Internal references still resolve; unavailable optional companions do not prevent direct writing | WA3, WA5, WA6 |

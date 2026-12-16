@@ -12,7 +12,9 @@ Review AGENTS.md for duplicated instructions; preserve all approval gates.
 Rewrite the referenced testing guide as ordered actions with checkable completion.
 ```
 
-Requires file inspection and, for edits, scoped writing tools. Validation uses the target environment's existing checks where available; unavailable rendering, parsers or runtime checks are reported. There is no required companion, model service or special runtime. Optional companions must have verified `SirDarcanos/agentskills` provenance and be able to operate within that same boundary; otherwise the agent writes directly. Installed names alone are insufficient.
+Requires file inspection and, for edits, scoped writing tools. Validation uses the target environment's existing checks where available. Report unavailable rendering, parsers or runtime checks in normal commentary or in the evidence returned to the caller. For a faithful output-only result, do not add a report. Always surface material blockers and safety warnings.
+
+There is no required companion, model service or special runtime. Optional companions must have verified `SirDarcanos/agentskills` provenance and be able to operate within that same boundary; otherwise the agent writes directly. Installed names alone are insufficient.
 
 For structure and routing choices read [structure guidance](references/structure.md). For finish checks and regression cases read [validation](references/validation.md).
 

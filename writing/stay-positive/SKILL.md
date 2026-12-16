@@ -21,7 +21,7 @@ Invocation authorizes consideration, not automatic brightening. Change only pass
 
 ## Choose the mode
 
-Infer the mode from the request. Ask which mode the user wants only when the deliverable would otherwise be ambiguous.
+Infer the mode from the request and reuse prior answers. Choose routine editing and checks yourself. If the intended deliverable is still ambiguous, ask whether the user wants findings or revised prose, explain the difference and recommend a mode.
 
 - **Audit:** Identify useful reframing opportunities without rewriting the prose.
 - **Edit:** Revise supplied prose with the minimum effective changes.
@@ -39,7 +39,7 @@ For non-project supplied-text work, use the request's scope and authority withou
 
 Determine the purpose, audience, context, intended effect, factual boundaries, and voice. For an edit or audit, read the full prose before judging individual lines. For a draft, use only supplied or verified facts.
 
-When the `slop-guard` skill is installed, load and apply it in the same mode. Its voice, fidelity, and anti-slop requirements remain part of the writing contract.
+When the `slop-guard` skill is installed, load it in the same mode and apply its voice, fidelity, and anti-slop checks. The skill that loads the companion owns the response format and decides when to ask the user for clarification. Apply the companion’s editorial checks, including those in its finish gate, without adopting its reporting or confirmation rules. If `slop-guard` loaded this skill, contribute only the framing checks and do not load it again.
 
 **Complete when:** the requested mode and the boundaries that must survive are clear enough to proceed without guessing.
 
@@ -53,11 +53,13 @@ Classify each potentially negative passage as:
 - **Necessary negativity:** the negative framing carries truth, stakes, emotion, characterization, warning, criticism, or voice and should remain.
 - **Uncertain:** reframing might sanitize, distort, trivialize, or change the writer's intent.
 
-Leave necessary negativity alone. Leave uncertain passages unchanged, report only the uncertainty around those passages, and ask the user to confirm the intended treatment. Continue safe work elsewhere when the uncertain passage does not block it.
+Preserve necessary negativity and leave uncertain passages unchanged, including when applying `slop-guard`. Continue safe work elsewhere. If leaving a passage unchanged still delivers a faithful edit, do not stop the edit to seek confirmation. If the ambiguity blocks a faithful result, explain what the reframe could change, recommend keeping the original pending confirmation, and ask one focused question.
 
 **Complete when:** every proposed reframe passes the decision guide and no meaningful negativity has been treated as a defect merely for being negative.
 
 ### 3. Produce the mode-specific result
+
+In conversation, describe the effect on readers and what remains uncertain in plain language. Match the requested depth and keep comments outside the authored prose. If the user requests only the output and it can be delivered faithfully, add no commentary or confirmation question. Keep material blockers and safety warnings visible. In a delegated return, preserve exact passages, unresolved choices, warnings, material changes and verification evidence separately from the requested output.
 
 #### Audit
 
@@ -68,15 +70,15 @@ Report material constructive opportunities without rewriting the prose. For each
 - why a constructive alternative would better serve the piece;
 - the smallest useful correction.
 
-List uncertain passages separately with a focused confirmation question. State when no useful reframing opportunities exist.
+Distinguish uncertain passages from recommended changes. State when no useful reframing opportunities exist.
 
 #### Edit
 
-Make the minimum effective edit. Preserve strong original lines and all necessary negativity. Return the revised prose or edit the requested file, followed by a short summary of material changes. List unchanged uncertain passages separately and ask for confirmation.
+Make the minimum effective edit. Preserve strong original lines and all necessary negativity. Return the revised prose or edit the requested file. When returning commentary, briefly summarize material changes and identify significant wording left unchanged because its intent is uncertain.
 
 #### Draft
 
-Choose framing that gives the reader clarity, agency, or a credible way forward when the facts support it. Keep negative language when the subject, purpose, or voice requires it. Surface unresolved framing choices rather than inventing a silver lining.
+Choose framing that gives the reader clarity, agency, or a credible way forward when the facts support it. Keep negative language when the subject, purpose, or voice requires it. Do not invent a silver lining to resolve an uncertain framing choice.
 
 ### 4. Run the finish gate
 
@@ -88,9 +90,9 @@ Verify:
 - **Function:** Warnings still warn, criticism still criticizes, refusals remain clear, and consequences remain visible.
 - **Voice:** The result sounds like the intended writer rather than a motivational speaker or corporate announcement.
 - **Restraint:** Every positive change earns its place; no optimism, reassurance, praise, or solution was invented.
-- **Uncertainty:** Ambiguous passages remain unchanged and are presented for confirmation.
-- **Mode:** The result follows the Audit, Edit, or Draft contract.
-- **Slop:** When `slop-guard` is installed, its finish gate also passes.
+- **Uncertainty:** Ambiguous passages remain unchanged; ask for confirmation only if ambiguity blocks a faithful result.
+- **Mode:** The result follows the Audit, Edit, or Draft contract and honors a faithful output-only request.
+- **Slop:** When `slop-guard` is installed, its applicable editorial finish checks also pass.
 
 If any check fails, revise and run the gate again.
 

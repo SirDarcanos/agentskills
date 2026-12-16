@@ -25,7 +25,7 @@ Read [Git mechanics](references/git-mechanics.md) before resolving; it covers st
 
 Resolve each compatible conflict so both intended effects survive; include necessary related edits only within approved scope. Inspect whole-file behavior, not just marker removal. Treat modify/delete, rename, binary, executable-bit, symlink and submodule conflicts according to their actual data and intended outcome. Missing content, incompatible product rules or uncertain meaning requires a decision, not a guessed winner or invented behavior.
 
-Preserve completed resolutions and pause the affected integration with the conflicting intentions, paths/commits, exact decision needed and recommended next step. Do not stage a partial file as fully resolved. Stage only fully inspected resolution paths with explicit path arguments; verify the staged result and protected index/worktree against the baseline.
+Choose routine resolution and checks within the approved operation. Preserve completed resolutions and pause for incompatible intent or unsafe continuation. Explain the behavior or work at stake, recommend the safest next action, and say what trade-off, decision or permission remains. Keep the exact conflicting intentions, paths and commits with the evidence. Do not stage a partial file as fully resolved. Stage only fully inspected resolution paths with explicit path arguments; verify the staged result and protected index/worktree against the baseline.
 
 **Complete when:** each conflict is either intentionally resolved and narrowly staged, or preserved with a precise blocker. Unrelated work remains unchanged.
 
@@ -51,4 +51,4 @@ Abort, discard, skip, push and merge-to-main are separate actions requiring thei
 
 ## Return
 
-Report operation/branch/HEAD, resolutions and retained intentions, protected-work comparison, check commands/results/gaps, completed versus pending integration, and the exact decision or permission needed. Distinguish local completion from push, PR merge, deployment and release. For package validation rather than target integration, read [validation](references/validation.md).
+In direct updates and the return, explain what the combined change preserves, what was checked, and whether the operation can finish. If a check or capability is missing, say what that prevents and recommend the smallest next step. Match the user’s requested technical depth. Keep the operation, branch, HEAD, resolutions, protected-work comparison, exact check commands and passed/failed/unrun results, pending effects and approval details in the report. Return that evidence and stopping point directly to the calling lead when assigned. Distinguish local completion from push, PR merge, deployment and release. For package validation rather than target integration, read [validation](references/validation.md).

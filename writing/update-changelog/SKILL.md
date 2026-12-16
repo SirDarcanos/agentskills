@@ -45,7 +45,7 @@ Determine whether the update should:
 - add a missing historical release; or
 - correct an existing entry.
 
-Ask when the target version, date, change range, or public impact cannot be established. Record only supported facts.
+Reuse prior answers and select entries, categories and checks from the inspected evidence. Ask when the target version, date, change range, or public impact cannot be established. Explain what would change for readers and recommend a supported course or say what evidence is missing. Record only supported facts.
 
 This step is complete when every proposed entry has a source and a single destination in the changelog.
 
@@ -97,7 +97,7 @@ Check all of the following:
 - no unrelated release content changed;
 - no unsupported claims, local paths, or credentials were introduced.
 
-Report the section updated, entries added or moved, and any evidence gap that prevented an entry or link.
+In direct updates and the return, explain what readers can learn from the new entries, what was checked, and what missing evidence prevents; recommend the smallest follow-up and give technical detail when requested. Keep exact section, version and link details, unchanged history, and unresolved decisions available to the calling lead. Preserve the file’s voice and conventions; keep commentary separate and honor an output-only request when the content can be delivered faithfully. Updating the file does not publish the release.
 
 ## Skill validation
 
