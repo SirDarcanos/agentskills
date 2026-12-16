@@ -25,6 +25,8 @@ Only delegated work or recorded acceptance correction loads Work On's documented
 
 Map every in-scope acceptance criterion to representative setup/input, action and externally observable outcome: returned data, persisted state, failure, side effects or workflow transition. Include relevant rejection/recovery paths and cross-component risks. Use the smallest real boundary that can demonstrate the commitment; reuse adequate existing checks. The lead chooses routine harnesses and seams, not the maintainer.
 
+One example can cover several criteria when each outcome is independently observable. Map all relevant IDs to it. Extend an existing example before adding another full workflow run; keep separate cases for distinct failures, such as a save that succeeds but loses data on restart. For a confirmed bug, cover the reported symptom rather than the internal fix.
+
 Record each example's criterion ID, authoritative intent source, relevant components, expected result, command/environment, data/setup/cleanup authority and finite run/timeout bounds. Technical fixture values illustrate an approved rule; they must not invent new product requirements. If the agreement permits several materially different outcomes, stop the affected example and recommend a concrete clarification to the product owner. Preserve unaffected work; approval of revised intent precedes implementation and updates to its authoritative record.
 
 Mark mocked boundaries and what they cannot prove. Missing material infrastructure, access, dependency or representative environment leaves that criterion blocked/unverified; a stubbed pass cannot establish real integration. Do not silently replace a material check or install/start services to make it runnable.

@@ -56,7 +56,7 @@ Prepare one brief in conversation or the approved task/plan home:
 | Checks | Acceptance/risk → sufficient existing coverage or needed check; command/environment, expected result, actual baseline versus planned/failed/not-run checks and limits |
 | Documentation | Authoritative homes, owner/approval status, domain disposition or justified no-change decision |
 
-Propose new checks only for gaps. Cover material security/privacy, destructive effects, persistence/recovery and domain failure paths. Planned checks are not executed evidence; an unrun baseline is unknown. Apply the conditional domain handoff when triggered; unresolved domain capability/meaning/approval blocks only dependent design.
+Propose new checks only for gaps. Identify the observable failure existing assertions would miss. Prefer extending a check at the least costly reliable boundary; weigh runtime and upkeep against the extra protection. Cover material security/privacy, destructive effects, persistence/recovery and domain failure paths. Planned checks are not executed evidence; an unrun baseline is unknown. Apply the conditional domain handoff when triggered; unresolved domain capability/meaning/approval blocks only dependent design.
 
 **Done:** actionable structure and risk/check mapping preserve settled commitments; consequential changes return to their authority owner.
 

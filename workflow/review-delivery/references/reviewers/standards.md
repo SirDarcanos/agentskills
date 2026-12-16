@@ -16,4 +16,8 @@ Compare what changed producers supply with what consumers expect. Include compat
 
 ## Verification and maintenance
 
-Read the relevant assertions and actual results. Identify which failures the checks would detect and what remains unverified. Check authoritative documentation, examples, changelog and release classification against project policy. For each section return the evidence and its limits, a gap or a reason it does not apply. Use the shared [finding format](../report.md#findings).
+Read the relevant assertions and actual results. Identify which failures the checks would detect and what remains unverified. For a confirmed fix, look for a sensitive regression check or a practical reason and alternative evidence. Request additional coverage only for a specific missed failure or binding requirement.
+
+Challenge unnecessary tests too. Compare changed cases with existing coverage: would removing one leave a meaningful regression undetected? Flag duplicated setup or assertions when they add concrete runtime or maintenance cost without protection. Identify checks that repeat the implementation or would fail after a behavior-preserving refactor. Recommend consolidation only when the remaining checks preserve required assertions, distinct boundaries and environments. A high test count alone is not a finding.
+
+Check authoritative documentation, examples, changelog and release classification against project policy. For each section return the evidence and its limits, a gap or a reason it does not apply. Use the shared [finding format](../report.md#findings).

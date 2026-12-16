@@ -16,6 +16,10 @@ Before Git writes, discover/read compatible `implementation-preflight` and perfo
 
 Inspect assertions and affected paths, not names/counts. Map acceptance and meaningful failure risks to existing coverage or a needed focused check, command/environment, expected result and baseline status. Cover relevant denial/disclosure, persistence/recovery, destructive-effect and domain boundaries safely. Reuse adequate coverage; no universal suite or new-test quota. Material unavailable checks remain explicit blockers, not permission to install.
 
+Before adding a test, ask what meaningful regression would otherwise go unnoticed. Prefer extending an existing case. Choose the fastest reliable boundary that exposes the failure, weighing setup and maintenance costs. For a confirmed bug, keep a regression check when practical; otherwise explain the constraint, alternative evidence and remaining risk. Never pad coverage percentages or waive required checks.
+
+Consolidate duplicates only within scope. Compare failure modes, assertions and environments first, then rerun the affected checks. Keep distinct protection even when results look alike: a calculation test can pass while the saved result is wrong.
+
 The lead chooses the smallest useful method under binding target policy, without a maintainer seam questionnaire. Discover/read its compatible entry and conditional references; record source/revision or digest:
 
 | Method | Use and inspect on return |
