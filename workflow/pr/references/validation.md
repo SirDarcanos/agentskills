@@ -11,7 +11,7 @@ For routine documentation and executable changes, failed/unrun/stale checks, and
 3. Material failures, unrun/stale checks, unresolved findings and uncertainty remain prominent with consequences and next actions; no unsupported blanket verification claim appears.
 4. Unchanged tests/CI/deployment/reversal details are omitted from the summary unless decision-relevant; protection changes, migration actions/owners and source-revert limits remain visible when relevant.
 5. Intended closure uses `Closes #X`, related-only references use `Refs #X`, and neither `Fixes` nor `Resolves` is used as a closing keyword. Publication preserves target completion policy.
-6. Entry, impact guidance and README agree on internal diligence versus the maintainer-facing summary. Evidence links are accessible and disclosure-safe; unavailable storage/publication is reported honestly.
+6. Entry, impact guidance and README agree on internal diligence versus the maintainer-facing summary. Compare a direct update and the lead's detailed return from the same evidence: report and publication outcomes stay distinct. Evidence links are accessible and disclosure-safe; unavailable storage/publication is reported honestly.
 
 Reusable authored fixtures may live beside repository validation tooling; they are not per-change execution reports. Existing historical reports retain their original results and may illustrate older formatting. Static assertions and authored examples do not demonstrate autonomous runtime behavior.
 

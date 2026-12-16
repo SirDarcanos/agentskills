@@ -11,7 +11,7 @@ Own the decision report and authorized PR preparation/publication, not implement
 
 Locate applicable target instructions and its meaningful project agreement: context/decision authority, requested effects/stages, safety, verification/review, documentation and evidence/continuation. Reuse compatible guidance regardless of filenames or Setup origin. Missing/conflicting common guidance blocks dependent project reporting with a specific reconciliation recommendation, not automatic setup. Conditional gaps block only their capability. Common policy comes from that agreement; this package owns the PR procedure.
 
-Identify target, audience, requested report or exact PR action, approved behavior/exclusions, agreement revision and acceptance IDs, comparison baseline, branch/base/PR target, protected work, evidence location and permitted disclosure. Read target instructions and relevant workflow, documentation, tracker-completion and release policies. Ordinary requests supply these facts through conversation and inspection; no handoff form is required.
+Identify target, audience, requested report or exact PR action, approved behavior/exclusions, agreement revision and acceptance IDs, comparison baseline, branch/base/PR target, protected work, evidence location and permitted disclosure. Read target instructions and relevant workflow, documentation, tracker-completion and release policies. Reuse prior answers and inspect authorized sources before asking. Choose routine report structure and evidence placement under project rules, without asking the user to reconcile specialist reports. Ask only for a material unresolved reporting choice or exact permission: explain what it affects, recommend a course and name the trade-off or uncertainty. No handoff form is required.
 
 For a bounded handoff, consume the caller's agreement, deciding sources/revisions (including dirty files), checks/environment, confirmed decisions/gaps, effect authority, ownership/state and expected return. Inspect the actual artifacts and raw results, not just the caller's preferred verdict. Preserve existing build/accept/report gate decisions and finding lineage; this package does not decide them anew.
 
@@ -39,7 +39,7 @@ Read [impact accounting](references/impact.md) completely for every report. Insp
 
 ## 4. Write the decision report
 
-Write for a maintainer deciding whether to merge, without requiring code reading or an audit of engineering notes. Follow the target's PR template while keeping the summary outcome-first. Aim for 100–200 words for routine changes; use more when consequential risks, migrations or required decisions need explanation. Do not pad a simple report to reach a word target.
+Write for a maintainer deciding whether to merge, without requiring code reading or an audit of engineering notes. In updates as well as the report, explain what the evidence establishes, what still blocks reporting or publication and what happens next. Follow the target's PR template while keeping the summary outcome-first; give technical depth when requested. Aim for 100–200 words for routine changes; use more when consequential risks, migrations or required decisions need explanation. Do not pad a simple report to reach a word target.
 
 1. Explain what changed or was fixed, the before/after outcome and why it matters, in project language. Explain necessary technical terms.
 2. Give a brief plain-language verification result: what meaningful behavior was checked and the outcome. Distinguish independent review from direct inspection. Say which checks passed, not “all tests passed” unless that exact complete scope is evidenced. Put commands and technical provenance in supporting evidence.
@@ -57,6 +57,6 @@ Use temporary local storage for intermediate logs and snapshots. Publish only us
 
 For opening/updating a PR, read [publication](references/publication.md) completely. With report-only authority, skip remote mutation and return the draft. With missing permission/capability, return the useful report plus the blocked action and recommended next step.
 
-Return complete/partial/blocked **report and publication outcomes separately**: report/artifact pointer, reported baseline/state, actual check/review coverage and limitations, findings/blockers, test/CI impact, documentation disposition, applied versus proposed effects, PR URL/read-back if any and next action. A complete blocked-delivery report is not accepted delivery. Stop without merge, closure, deployment, release, installation or automatic progression.
+Return complete/partial/blocked **report and publication outcomes separately**, both in the user-facing result and in any detailed handoff to the lead. Include: report/artifact pointer, reported baseline/state, actual check/review coverage and limitations, findings/blockers, test/CI impact, documentation disposition, applied versus proposed effects, PR URL/read-back if any and next action. A complete blocked-delivery report is not accepted delivery. Stop without merge, closure, deployment, release, installation or automatic progression.
 
 For changes or validation of this package, read [validation](references/validation.md).

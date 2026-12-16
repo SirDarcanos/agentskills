@@ -31,7 +31,7 @@ For each relevant boundary, record representative inputs, observed behavior, pro
 
 A suspected defect with unresolved intent remains unknown, with the suspicion recorded. Existing assertions and snapshots are evidence, not automatic product authority. For mixed snapshots, split intended assertions from defect observations; avoid approving a whole golden file just because it matches. A known-defect diagnostic may describe or reproduce old behavior, but label it non-protecting and exclude it from preservation gates. Its later correction can legitimately change that observation.
 
-Select cases for the proposed change's meaningful risks, including relevant error paths and side effects. Bound case count, repeat count and command timeout before execution. Avoid broad coverage drives or copying real private data into fixtures. Unknown material intent blocks permission to change that boundary, not capture of observations elsewhere.
+Select cases for the proposed change's meaningful risks, including relevant error paths and side effects. Bound case count, repeat count and command timeout before execution. Avoid broad coverage drives or copying real private data into fixtures. Choose routine cases and capture checks without asking the user to design them. Reuse prior answers and inspect authorized intent sources first. Unknown material intent blocks permission to change that boundary, not capture elsewhere. If the owner needs to decide, explain who relies on the behavior, recommend what to preserve or clarify and why; obtain exact permission before any probe outside the approved effects.
 
 **Complete when:** each selected boundary has provenance, an explicit disposition, a protecting or diagnostic check plan and any unresolved intent decision.
 
@@ -49,7 +49,9 @@ Demonstrate sensitivity to a relevant invariant change: run a reversible, author
 
 Inspect the actual diff/manifest: only authorized tests/probes/documentation changed, temporary perturbations restored, unrelated bytes/modes/link targets and index work preserved. Retain useful checks and evidence at the approved location; remove only explicitly authorized unchanged owned scratch. Preserve uncertain/interveningly changed artifacts and record their disposition. Update owned documentation/changelog under target policy or justify no change.
 
-Return **complete**, **partial** or **blocked**, with:
+In direct updates, failures and completion, distinguish what people rely on today from observed behavior whose intent is unknown or known to be wrong. Say which protection was checked, what remains uncertain or unavailable, and what decision or next check would let a later change proceed. Explain necessary terms and give technical detail when requested.
+
+Return the full evidence to the lead for a handoff, or keep it available alongside the direct result. Return **complete**, **partial** or **blocked**, with:
 
 - Proposed risky change and scoped agreement references; reuse current task/preflight context.
 - Protected intended invariants, provisional unknown baselines and separate defect reproductions, each with intent/observation provenance.

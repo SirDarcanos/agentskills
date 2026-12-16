@@ -49,7 +49,9 @@ After the final freshness check, reconcile the required roster with actual repor
 
 ## Return format
 
-Use Markdown; no required machine schema:
+For standalone review, lead with the verdict in plain language. For each material finding, say who or what is affected, when the problem occurs, why it is serious, how certain the evidence is and what you recommend. For a blocker, distinguish a missing check or reviewer from a demonstrated defect and say whose action or decision is needed. Keep both visible if both apply. Explain necessary terms and give technical depth on request. Recommend repairs without performing or authorizing them.
+
+For a delivery handoff, return the verdict, findings and full evidence to the lead for disposition and follow-through. In both uses, keep the full report available in Markdown; no required machine schema:
 
 ```text
 Verdict: Blocked / Changes required / Clear; coverage status and reasons

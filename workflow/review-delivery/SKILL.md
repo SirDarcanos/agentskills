@@ -7,6 +7,8 @@ description: Review a change, commit, branch or pull request against project sta
 
 Own the independent review from scope selection through one review verdict. The caller supplies the change and evidence, not a reviewer list. Standalone review stops at the report. Do not repair files, accept delivery, publish, close issues or change installed skills. Loading this package grants no delegation, disclosure, spending or mutation permission.
 
+Resolve the scope and plan assignments within the request and its authority. Inspect sources and reuse prior answers before asking for material missing intent or permission. Say what the missing input prevents, recommend the smallest way to resolve it and explain any trade-off. In standalone updates, say what can be assessed, what's uncertain or blocked and what would let review continue.
+
 ## 1. Establish agreement and authority
 
 Locate applicable target instructions and the meaningful project agreement: context/decision authority, requested effects/stages, safety, verification/review, documentation and evidence/continuation. Reuse existing guidance regardless of filenames or Setup origin. For missing or conflicting common guidance, block dependent review with a specific reconciliation recommendation, not automatic setup. Conditional gaps block only their capability. Same-session evidence may remain in conversation; persistence is user-selected, while active owners, uncertain effects and spent allowances still need safe accounting.

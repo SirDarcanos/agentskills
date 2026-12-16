@@ -11,7 +11,9 @@ Own executable examples and small implementation increments for one agreed workf
 
 Reuse applicable project guidance and relevant context/authority pointers once per context, including directory/runtime restrictions. Check decision/effect authority, safety, verification/review, documentation and continuation responsibilities. Direct and bounded use accept equivalent layouts. Missing/conflicting common guidance blocks dependent work: name the gap and recommend explicit setup/reconciliation without starting it or inventing policy. Conditional gaps block only that capability.
 
-Identify the agreed workflow, acceptance IDs, exclusions, affected components/callers, material integration boundaries and protected work. Inspect supplied readiness and existing checks against current source, dirty content, configuration and environment; reuse current evidence. Bound owned implementation/test effects. Plan-only requests return an example/check plan.
+Identify the agreed workflow, acceptance IDs, exclusions, affected components/callers, material integration boundaries and protected work. Inspect supplied readiness and existing checks against current source, dirty content, configuration and environment; reuse current evidence. Bound owned implementation/test effects. In direct use, choose the example and check strategy within the project's rules rather than asking the user how to test. Plan-only requests return an example/check plan.
+
+Check prior decisions and authorized sources before asking about workflow intent or effects. When the owner needs to decide, explain what users would experience, recommend an outcome or request the exact permission needed, and state the trade-off.
 
 Use compatible `implementation-preflight` before Git writes, or inspect a current supplied result for the same scope/state; outside Git retain a before/after manifest. Actual meaning/decision-record changes use discovered `domain-modeling`; reading definitions alone needs no invocation. Missing/incompatible companions block their dependent route.
 
@@ -53,7 +55,9 @@ After implementation or intervening edits, refresh checks dependent on changed c
 
 Inspect the actual diff/manifest against scope and protected bytes, index work, modes and links. Account for all probes, test data and temporary perturbations; remove only authorized unchanged owned scratch, preserving uncertain/interveningly changed artifacts.
 
-Return **complete**, **partial** or **blocked**, including:
+In direct updates, failures and completion, explain which agreed workflow behavior was observed, what remains unproven and what happens next. Say if a blocker or decision prevents progress; for example, a simulated payment check does not show that customers can pay through the real service. Give technical detail when requested.
+
+Return the full evidence to the lead for a handoff, or keep it available alongside the direct result. Return **complete**, **partial** or **blocked**, including:
 
 - Scoped acceptance IDs; reuse current task/preflight context rather than reconstructing a lead record.
 - Per criterion: examples/commands, observed baseline failure or existing-pass/sensitivity evidence, implementation increments, final result and evidence pointers, checked source/test/config/environment identities, and remaining failure-path/integration limits.
