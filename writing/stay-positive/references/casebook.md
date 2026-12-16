@@ -82,7 +82,19 @@ These examples show decisions, not replacement formulas. Match the function and 
 
 **Decision:** Preserve when the hostility establishes character, narration, or conflict.
 
-## Ask
+## Preserve uncertainty or ask if it blocks delivery
+
+The questions below are for requests that cannot be fulfilled faithfully without resolving the ambiguity. If an output-only edit can keep the uncertain passage unchanged, edit the clear passages and return just the revised prose.
+
+### Mixed edit with an output-only request
+
+**Request:** “Make this feedback more constructive. Return just the revised text.”
+
+**Source:** “Stop wasting my time with incomplete requests. The launch was a disaster.”
+
+**Result:** “Please include the required details before sending the request so I can act on it. The launch was a disaster.”
+
+**Why:** The first sentence can change without altering the requirement. The blunt verdict might be deliberate, so it stays as written. If the task instead requires replacing that verdict with specific failures and none are supplied, ask for the missing facts rather than inventing them.
 
 ### Possible sanitization
 

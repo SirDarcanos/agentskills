@@ -96,9 +96,12 @@ Consider more than classification. These patterns are starting points to combine
   judgments guide bounded steps. Keep inferred state distinct from observed facts,
   and check freshness before applying results to changed situations.
 
-For open-ended requests, offer the few directions that best serve the user's goal
-and recommend a starting point. For concrete requests, choose the relevant pattern
-and build; brainstorming is not a mandatory detour.
+Reuse prior answers and inspect the app, its checks and available integration docs
+before asking. Recommend a starting point for exploration; for a concrete authorized
+build, choose the routine integration and checks within the project's rules and the
+user's collaboration preferences. Ask only when the intended behavior, scope,
+meaningful resource or disclosure trade-off, or permission needs a decision. Explain
+who would be affected, recommend a course and state what remains uncertain.
 
 **Complete when:** the application behavior, semantic decisions, and code-owned
 operations are explicit, or an exploration has yielded a recommended starting point.
@@ -184,6 +187,15 @@ and calibrated probabilities from another model or serving path do not transfer.
 Use the offline and live checks in the integration reference. Report which checks
 ran, their results, and limitations, including hardware and model version for
 performance claims. Live tests use only authorized data and serving destinations.
+
+In direct updates, findings and the return, lead with what the application now does
+for its users and what happens when the evidence or model is unavailable. Explain
+which behavior a mock established and which claims (such as live reliability or
+performance) remain unverified. Recommend the smallest useful next step and give
+technical depth on request. For a bounded caller, return the exact contract, tested
+destination and model, check results, limits and stopping point directly. Keep wire
+formats and precise checks in the implementation and evidence; a status explanation
+does not change them or start a deployment.
 
 **Complete when:** tests cover decisions and application effects, transport failures
 remain distinct from valid uncertainty, and untested assumptions are reported.

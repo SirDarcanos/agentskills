@@ -25,7 +25,7 @@ Determine:
 - commits and diff between the current branch and its likely base;
 - the current branch's open, closed, or merged pull request when `gh` is available.
 
-Fetch remote refs when `origin` exists and fetching is safe. Explicit project branch policy wins, including a policy with no integration branch. Otherwise treat an existing `develop` or `development` branch as a candidate integration branch; ask when candidates remain ambiguous.
+Fetch remote refs when `origin` exists and fetching is safe. Explicit project branch policy wins, including a policy with no integration branch. Otherwise treat an existing `develop` or `development` branch as a candidate integration branch; ask when candidates remain ambiguous after inspecting project guidance and branch history.
 
 If the directory is not a Git repository, report that no branch preflight applies and let the active implementation workflow continue.
 
@@ -52,6 +52,8 @@ Create a new short-lived branch when any of these are true:
 
 Ask before proceeding when the branch purpose is ambiguous, working-tree changes appear unrelated, an open pull request targets a different base, or selecting the correct route would require a stash, reset, rebase, force push, discard, or transfer of work. Never perform those operations implicitly.
 
+Select routine Git mechanics yourself from inspected state and prior decisions. When a question is required, explain what could happen to current work or which changes would be reviewed together. Recommend a safe route, name the exact branches or operation and say what permission or decision is needed.
+
 Clearly related uncommitted changes on the default or integration branch may move onto a new branch with `git switch -c`; this preserves the working tree. Ask first when their relationship to the request is uncertain.
 
 This step is complete when exactly one route is selected: continue the current branch, branch from the integration branch, or branch from the default branch.
@@ -67,8 +69,10 @@ When creating a branch:
 
 When continuing a branch, preserve its name, history, upstream, and working tree. Do not rebase, merge the base, force-push, or rename it merely as preflight. Recompare protected bytes, modes, link targets and index entries after preparation; uncertain ownership blocks conflicting branch operations, not inspection. Return a specific blocker rather than clearing protected work.
 
-Return created/continued branch, base, PR target/existing PR and unavailable remote/CLI limits. This step is complete when `HEAD` is on the suitable non-base working branch.
+This step is complete when `HEAD` is on the suitable non-base working branch and protected work is accounted for.
 
 ### 4. Return to the caller
 
-Return the branch, base, intended PR target, existing PR state and any blockers or unavailable information to the caller, whether that is the agent handling a direct request or a calling workflow or skill. The caller retains implementation, checks, review, documentation and commits. Offer PR preparation only; execute that stage only when selected. Preflight starts no implementation or publication stage itself.
+For direct use, explain in plain language throughout whether new work can start separately, what existing work was preserved and what cannot be confirmed. If remote access or a tool is unavailable, say which branch or pull-request facts remain unknown and recommend the smallest next check.
+
+Return whether the branch was created or continued, its exact name and base, intended pull-request target, existing PR state, protection checks and blockers to the calling workflow. Keep the same evidence available in direct use and give technical detail when requested. The caller retains implementation, checks, review, documentation and commits. Offer PR preparation only; execute that stage only when selected. Preflight starts no implementation or publication stage itself.

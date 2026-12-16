@@ -19,9 +19,9 @@ Load this skill when the user:
 
 Apply it to prose meant for people, including documentation, reports, articles, announcements, marketing copy, and fiction. Do not apply it to source code or visual design.
 
-Infer whether the user wants an audit, edit, or draft from the request. A review authorizes findings only, not a rewrite. If two modes are plausible and the choice would change the deliverable, ask which one the user wants.
+Infer whether the user wants an audit, edit, or draft from the request. A review authorizes findings only, not a rewrite. If two modes are still plausible after checking the request and supplied material, ask only if the choice would change the deliverable. Explain the difference, for example recommending findings first when a rewrite might change the writer’s voice.
 
-When the `stay-positive` skill is installed, load and apply it in the same mode when the user requests constructive framing or the writing contract calls for it. Negative language is not itself slop; use `stay-positive` only where reframing can preserve meaning, context, stakes, emotion, and voice. If `stay-positive` loaded this skill, treat both skills as active without loading it again.
+When the `stay-positive` skill is installed, load it in the same mode when the user requests constructive framing or the writing contract calls for it. Negative language is not itself slop; reframe only where meaning, context, stakes, emotion, and voice survive. The skill that loads the companion owns the response format and decides when to ask the user for clarification. Apply the companion’s editorial checks, including those in its finish gate, without adopting its reporting or confirmation rules. If `stay-positive` loaded this skill, contribute only the voice, fidelity, and anti-slop checks and do not load it again.
 
 ## Choose the mode
 
@@ -47,7 +47,7 @@ Read the full draft and any nearby style guide before judging individual lines. 
 - which facts, claims, quotations, uncertainty, and terminology must survive;
 - which voice signals belong to the writer, such as vocabulary, cadence, bluntness, humor, formality, digressions, or rough edges.
 
-Ask one focused question only when missing information blocks a faithful result. Do not make the user restate facts available in the draft or repository.
+Reuse prior answers and choose the editorial method and checks. Ask one focused question only when missing information blocks a faithful result; say what would be unsafe to infer and recommend how to proceed. Do not make the user restate facts available in the draft or repository.
 
 **Complete when:** the purpose, audience, factual boundaries, and voice constraints are known well enough to evaluate the prose without guessing.
 
@@ -76,6 +76,8 @@ Do not let a clean phrase scan excuse unsupported, repetitive, or purposeless pr
 
 ### 4. Produce the mode-specific result
 
+In conversation, lead with what affects readers, what the review or edit establishes, and any unresolved factual or voice choice. Explain editorial terms when needed and give more detail on request. In a delegated return, keep exact quotes, locations, findings and verification evidence separate from the requested output. When only the requested output is wanted and it can be delivered faithfully, add no commentary or questions. Keep material blockers and safety warnings visible.
+
 #### Audit
 
 Report findings without rewriting the draft. For each finding, provide:
@@ -96,10 +98,10 @@ Make the minimum effective edit:
 - protect concrete details instead of replacing them with polished abstractions;
 - remove repetition and generic scaffolding before swapping words;
 - retain deliberate fragments, repetition, hedging, passive voice, or jargon when they serve the piece;
-- flag unsupported claims that cannot be repaired from available facts;
+- identify unsupported claims that cannot be repaired from available facts; leave them unchanged in a faithful output-only edit, and flag them in any separate commentary or delegated return;
 - never invent evidence, examples, statistics, quotations, product capabilities, or opinions.
 
-Return the revised prose, or edit the requested file, followed by a short summary of material changes. Mention unresolved factual or interpretive questions separately.
+Return the revised prose or edit the requested file. When returning commentary, include a short summary of material changes and keep unresolved factual or interpretive questions separate.
 
 #### Draft
 
@@ -128,7 +130,7 @@ Before returning the work, verify:
 - **Patterns:** Flagged constructions were judged in context; repeated clusters were fixed.
 - **Rhythm:** Sentence and paragraph shapes fit the content without becoming mechanical.
 - **Restraint:** Strong original lines survived, and edits did not sanitize useful character.
-- **Mode:** Audits contain no rewrite; edits contain the revision and change summary; drafts respect the factual boundary.
+- **Mode:** Audits contain no rewrite; edits contain the revision and, when commentary is appropriate, a separate change summary; drafts respect the factual boundary.
 
 If any check fails, revise and run the gate again.
 

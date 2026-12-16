@@ -21,6 +21,8 @@ For project work, reuse applicable project instructions and the existing working
 
 A named standalone assessment uses request-specific scope without manufacturing a project agreement. Neither setup nor ordinary skill invocation opts into an assessment. The authorization reference still governs exact invocation/policy, disclosure, shared reservations and lifecycle; no delivery entry is needed to obtain model policy. Missing autonomous permission remains no-call, and ordinary work needs no model result.
 
+In direct use, explain in plain language what the assessment can establish and what it cannot, including in updates, questions and failures. Reuse prior answers and inspect authorized evidence before asking; choose routine evidence checks and question mechanics. If the criterion or permission still needs a decision, explain its effect and recommend the smallest next step without bypassing the gate. If Pplx could not be used, say why, what remains unassessed and what the existing fallback rules allow. Give technical detail when requested.
+
 ## Workflow
 
 ### 1. Choose the answer path
@@ -123,7 +125,7 @@ Validate the response as described in the API reference before interpreting it. 
 
 Before reporting, recheck the evidence versions or measurement freshness against their sources. If deciding facts changed, treat the result as stale: refresh the state and make at most one corrected call only under rechecked authority and remaining shared allowance, or report that a current judgment is unavailable. Share this retry budget with evidence corrections below.
 
-Report:
+Lead with what the judgment means for the original question, not a probability table or raw API response. Include:
 
 1. **Decision:** Pplx's outcome for each relevant dimension, clearly attributed to Pplx. Preserve disagreements rather than averaging them into an unexplained overall verdict.
 2. **Evidence:** the deciding facts, criterion, and source references.
@@ -138,7 +140,7 @@ If the model contradicts a deterministic calculation or a sourced fact, show bot
 
 Treat the result as advisory. This command does not authorize code changes, deployments, purchases, or other consequential actions.
 
-This step is complete when the user can distinguish the model's output, verified evidence, the agent's interpretation, and unresolved uncertainty.
+This step is complete when the user can distinguish the model's output, verified evidence, the agent's interpretation, and unresolved uncertainty. Keep exact response fields and source references available without changing a requested format.
 
 ### 6. Resolve server lifecycle
 
@@ -149,7 +151,7 @@ This step is complete when the reused server is left untouched, or the owned ser
 ## Completion checks
 
 - Explicit invocation or exact approved policy authority is identified with a bounded question; denied routes report **no-call** and zero transport/server effects.
-- Shared reservations and actual attempts are reconciled; handoffs/resume did not reset limits. Return complete, partial, no-call or unavailable with evidence/policy/ledger pointers and the next action; stop at advisory assessment, not delivery or policy mutation.
+- Shared reservations and actual attempts are reconciled; handoffs/resume did not reset limits. Return complete, partial, no-call or unavailable with evidence/policy/ledger pointers and the next action. For a bounded handoff, send the lead the attributed result or exact reason no valid result is available, material limits and allowance/lifecycle status directly. Stop at advisory assessment, not delivery or policy mutation.
 - Suitability was assessed without changing the user's requested task.
 - For an unsuitable-question direct answer: the original question was addressed with sourced facts or calculations, or an evidence gap or clarification was reported; Pplx was not called and no server operations were performed.
 - For an unavailable-Pplx fallback: the blocker and configured or explicit fallback authority are recorded (or pending); any accepted assessment is labeled as the agent's, with no fabricated Pplx verdict or probabilities.

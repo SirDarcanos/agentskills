@@ -12,7 +12,7 @@ The skill supports three modes:
 - **Edit:** Makes the minimum effective changes to supplied prose.
 - **Draft:** Uses constructive framing where it serves the purpose and facts.
 
-Potentially negative passages are classified as constructive opportunities, necessary negativity, or uncertain. Uncertain passages remain unchanged and are presented to the user for confirmation.
+Potentially negative passages are classified as constructive opportunities, necessary negativity, or uncertain. The skill leaves uncertain passages unchanged and edits clear passages where possible. If that still gives you the output you asked for, an output-only result contains no commentary or questions. The skill asks for confirmation when ambiguity blocks a faithful result.
 
 When `slop-guard` is installed, Stay Positive loads it in the same mode so constructive framing also preserves voice and avoids generic prose. Resolve that companion through your agent's skill catalog or an explicitly configured location; it need not be installed beside Stay Positive. Without it, Stay Positive remains usable on its own.
 

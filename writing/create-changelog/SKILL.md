@@ -30,7 +30,7 @@ Inspect the project documentation, package metadata, tags, releases, commit hist
 - which earlier releases have enough evidence to document accurately;
 - the repository URL needed for version and issue links.
 
-Ask the user when the intended history range, release version, or public impact cannot be established. Record only supported facts; leave undocumented history out rather than reconstructing it from guesses.
+Reuse prior answers and choose which changes to include and where to put them from the inspected history. Ask when the intended history range, release version, or public impact cannot be established; explain what readers would see differently and recommend the supported scope or version if possible. Record only supported facts; leave undocumented history out rather than reconstructing it from guesses.
 
 This step is complete when every planned release and entry has a repository source.
 
@@ -86,7 +86,7 @@ Check all of the following:
 - version comparison links resolve to the intended tags when included;
 - no unsupported claims, local paths, credentials, or generated commit dumps remain.
 
-Report the releases covered, evidence gaps left undocumented, and any version decision that still requires confirmation.
+In conversation, lead with what history readers can now find, what could be checked, and what is missing or still needs a decision. If a source is unavailable, explain what it prevents and recommend the smallest follow-up. Give technical detail when requested. Keep exact versions, terms, and links in the changelog; keep commentary separate. For a changelog-only response, return only the requested content when it can be delivered faithfully. Creating the changelog does not publish a release.
 
 ## Skill validation
 

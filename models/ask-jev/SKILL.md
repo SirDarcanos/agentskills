@@ -17,6 +17,8 @@ For project work, reuse applicable project instructions and the existing working
 
 A named standalone assessment uses request-specific scope without manufacturing a project agreement. Neither setup nor ordinary skill invocation opts into an assessment. The authorization reference still governs exact invocation/policy, disclosure, shared reservations and lifecycle; no delivery entry is needed to obtain model policy. Missing autonomous permission remains no-call, and ordinary work needs no model result.
 
+In direct use, explain in plain language what the assessment can establish, what a service or access failure prevents, and what the existing fallback rules allow. Reuse prior answers and inspect authorized evidence first; choose routine evidence checks and question mechanics. When a criterion, disclosure or cost decision is needed, explain the practical consequence and recommend the smallest next step within the authorization rules. Match the user’s requested technical depth.
+
 ## Workflow
 
 ### 1. Route the original question
@@ -88,7 +90,7 @@ Recheck evidence versions and measurement freshness. If deciding facts changed o
 
 If the result is difficult to interpret or exposes a question-design defect, consult the upstream TypeSafe skill and relevant primitive/confidence documentation again. This may improve the explanation or identify a limitation; it does not permit changing the returned verdict. A changed criterion needs the user's agreement, and any corrected call still uses the same budget and consent rules. A further dependent request is outside this assessment: propose it and seek approval instead of starting a decision loop.
 
-Answer with Jev's decision and the agent's interpretation of the deciding evidence and criterion. Keep independently useful dimensions separate, include source references where they support the explanation, and describe material uncertainty or the smallest useful next step. For insufficient data, name what is missing. Scale the explanation to the question; a simple model test can receive a short result and interpretation.
+Lead with what Jev’s decision means for the original question, then distinguish the agent’s interpretation of the deciding evidence and criterion. Preserve requested formats and exact response details in the appropriate evidence, rather than substituting a conversational summary for them. Keep independently useful dimensions separate, include source references where they support the explanation, and describe material uncertainty or the smallest useful next step. For insufficient data, name what is missing. Scale the explanation to the question; a simple model test can receive a short result and interpretation.
 
 Avoid a fixed multi-section report for every question. Omit routine token usage, model version, probability tables, retry counts, validation status, and cleanup narration unless requested or needed to understand a limitation. Show relevant distributions when they clarify ambiguity; disclose unexpected billable attempts or uncertain charges when a failure makes them material. When reporting usage or cost, distinguish service-reported values from estimates and unknown usage across failed attempts.
 
@@ -101,7 +103,7 @@ Keep results advisory: the command authorizes no code changes, deployments, purc
 ## Completion checks
 
 - Explicit invocation or exact approved policy authority and original-question routing are recorded; denied routes return no-call with zero credential access or authenticated effects.
-- Shared reservations and actual/uncertain usage are reconciled without handoff/resume resets. Return complete, partial, no-call or unavailable with evidence/policy/ledger pointers and the next action; stop at advisory assessment.
+- Shared reservations and actual/uncertain usage are reconciled without handoff/resume resets. Return complete, partial, no-call or unavailable with evidence/policy/ledger pointers and the next action; stop at advisory assessment. For a bounded handoff, give the lead the exact blocker or attributed validated result, evidence gaps and attempt/spending disposition directly, rather than sending the user back to coordinate it.
 - Direct answers involved no Jev call or authenticated setup operations.
 - The governing criterion, neutral sourced evidence, comparison scope, and freshness are resolved or their gaps reported.
 - Disclosure and billable attempts stayed within exact policy or explicit authority and the stricter package/shared call, retry, correction and spending limits; credentials and unrelated private data stayed out of the payload and logs.

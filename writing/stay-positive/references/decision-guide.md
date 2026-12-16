@@ -45,7 +45,7 @@ Keep negative framing when it performs essential work.
 
 Preserving negativity does not require preserving cruelty, vagueness, exaggeration, or avoidable hostility around it.
 
-## Ask before changing
+## Preserve uncertain framing
 
 Treat a passage as uncertain when any of these questions cannot be answered confidently:
 
@@ -58,7 +58,7 @@ Treat a passage as uncertain when any of these questions cannot be answered conf
 7. Would it add hope, progress, praise, agency, a lesson, or a solution not established by the material?
 8. Could the original bluntness be a deliberate part of the writer's voice?
 
-Leave uncertain wording unchanged. Quote only the relevant passage, explain the possible loss in one sentence, and ask a focused confirmation question.
+Leave uncertain wording unchanged. Follow “Produce the mode-specific result” in [SKILL.md](../SKILL.md): if keeping the original allows a faithful output-only result, edit the clear passages and return the result without a note or question. If ambiguity blocks delivery, quote only the relevant passage and explain the possible loss when asking for confirmation.
 
 ## The preservation test
 
@@ -71,4 +71,4 @@ Before accepting a reframe, compare it with the source:
 - Is every new positive implication supported?
 - Would the writer recognize the voice?
 
-A single failed answer means preserve the source or ask the user.
+If any answer is no or uncertain, preserve the source. Ask only if that prevents a faithful result.
