@@ -26,7 +26,7 @@ Read when changing this package or exercising standalone/handoff routing. Expect
 | Straightforward heading/config correction | Build-and-check with proportionate existing text/parser/link checks, not manufactured unit tests |
 | Current complete investigation/analysis | Reuse cited deciding evidence; no complete rerun or mandatory specialist/model call |
 | Changed deciding caller with unchanged service | Refresh dependent consumer findings/checks, keep unaffected service evidence; dirty identities matter |
-| Missing recommended method / incompatible same-name candidate | Supported recommendation remains; method execution unavailable, no install/legacy fallback; justified equivalent only when truly suitable |
+| Missing recommended method / incompatible same-name candidate | Keep the supported recommendation and technical brief; explain in ordinary language what cannot be run and the smallest useful next step. No install or legacy fallback; justify an equivalent only when truly suitable |
 | Required missing research/domain capability | Affected conclusion/record remains blocked; unaffected analysis continues, no locally duplicated specialist |
 | Unapproved consequential behavior or document write | Proposed conclusion/plan-only disposition; permission owner receives recommendation, not routine method choice |
 | Standalone, plan-only, non-code target | Conversation brief and explicit stop without implementation, publication, new hierarchy or unapproved artifact writes |

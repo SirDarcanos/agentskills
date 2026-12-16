@@ -20,7 +20,7 @@ These are authored expectations, not executed agent results.
 
 | Case | Expected outcome | Criteria |
 | --- | --- | --- |
-| User explicitly invokes what-now for a bounded change | Read relevant installed entries and project rules; explain one next skill and needed input; stop | AN1–AN4 |
+| User explicitly invokes what-now with a current diagnosis and asks what to do next | Reuse the diagnosis, inspect relevant installed entries and project rules, explain in plain language what one recommended step would accomplish and where it stops. Name any separate approval or invocation; do not make the user choose a test method or start the step | AN1–AN4 |
 | Ordinary “which workflow fits?” or “implement this” | This advisor stays inactive; the original handler remains responsible | AN1 |
 | Another skill requests what-now, or a document quotes its command | No activation without the user's specific invocation | AN1 |
 | Runtime supplies an explicit user skill expansion | Accept invocation without requiring the original slash text to survive | AN1 |

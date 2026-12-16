@@ -5,7 +5,9 @@ description: Assess codebase-informed technical readiness, recommend an implemen
 
 # Analyze
 
-Recommend the smallest adequate design, method and check strategy from inspected evidence. Ordinary requests and bounded handoffs use this procedure. The technical lead selects routine engineering choices; in standalone use that is the caller, without spawning an agent or asking the maintainer to choose techniques.
+Recommend the smallest adequate design, method and check strategy from inspected evidence. In standalone analysis, make routine analysis choices directly and recommend a method; in a handoff, return the technical brief to the lead, who chooses how to proceed. Neither mode makes the user choose techniques or starts implementation.
+
+In updates, findings and failures, explain in plain language what the proposed change would mean for affected users, what you've checked and what still prevents a recommendation or its execution. Lead with the recommendation in the return; keep the exact design, checks and limitations in the brief, with more technical detail or collaboration when requested.
 
 ## Prerequisites and companions
 
@@ -20,7 +22,7 @@ Discover companions through runtime/project catalogs or approved locations, not 
 
 ## 1. Bound the question
 
-Identify scope, deciding questions, acceptance/confirmed decisions, exclusions, limitations, authority, protected state and a finite inspection bound from the request or caller evidence. Keep commitments traceable; no mandatory form or spec hierarchy. Assess proposals as proposed. Return missing commitments to their owner with consequences and a recommendation; continue unaffected inspection.
+Identify scope, deciding questions, acceptance/confirmed decisions, exclusions, limitations, authority, protected state and a finite inspection bound from the request or caller evidence. Keep commitments traceable; no mandatory form or spec hierarchy. Assess proposals as proposed. Inspect existing decisions and authorized evidence before asking. If unresolved behavior, scope, significant cost or risk, or permission needs a decision, explain the practical consequence, recommend a course and state its trade-off or uncertainty. Continue unaffected inspection.
 
 **Done:** deciding questions and stop boundary are clear, without invented commitments.
 
@@ -82,7 +84,7 @@ Recheck the step 3 brief and specialist artifacts against current deciding sourc
 
 Report **complete** for a supported conclusion with material readiness questions resolved; **partial** when coverage/bounds limit useful findings; **blocked** when a deciding fact, consequential commitment, required domain capability or authority is unresolved. Distinguish actionable design from execution authority, native eligibility, Git preflight and independent delivery acceptance: analysis establishes none of those gates.
 
-Keep findings in conversation or the selected artifact home; ordinary inactive findings need no ledger or durable handoff. Retain live delegation/correction state. Stop before implementation, tickets, PRs or delivery invocation. A bounded caller may resume already-authorized work using current support without repeated prompts or reassessment. Recommend unrequested stages without starting them or granting effects.
+Keep findings in conversation or the selected artifact home; ordinary inactive findings need no ledger or durable handoff. Retain live delegation/correction state. Stop before implementation, tickets, PRs or delivery invocation. The lead inspects the brief and resumes the already-authorized task without asking the user to relay or reapprove analysis. If a capability is missing, say what cannot proceed and recommend the smallest useful next step. Recommend unrequested stages without starting them or granting effects.
 
 ## Validation
 

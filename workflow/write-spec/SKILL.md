@@ -7,6 +7,8 @@ description: Write or revise a specification from an ordinary request or existin
 
 Own specification expression, fidelity and the selected artifact outcome. Follow this procedure in the caller's context; a handoff does not launch an agent. A Shape Work session is not a prerequisite.
 
+In updates and the return, explain what behavior the spec records, who it affects and what still needs deciding or checking. Keep ordinary replies concise and in plain language; give more detail when asked. Preserve exact acceptance criteria and approval evidence in the artifact or handoff.
+
 ## Authority and dependencies
 
 Reuse the project's applicable instructions and agreement once per context, including relevant context/authority pointers and directory/runtime restrictions. Check meaningful decision/effect, safety, verification, documentation and continuation guidance, not Setup provenance or templates. Identify specific absent/conflicting guidance and recommend explicit reconciliation without starting setup or rewriting policy. Missing common guidance blocks dependent project work; missing tracker/model/domain detail blocks only that capability.
@@ -16,7 +18,7 @@ In a configured project, invoking `/write-spec` on an agreed plan selects author
 Discover companions under project guidance; inspect complete entries and relevant references for actual semantic capability and source identity. Missing/incompatible helpers block their dependent route, not independent writing.
 
 - For unresolved product intent, recommend a bounded `shape-work` handoff: usable discovery brief, decision reuse and preserved concern dispositions. A writing request alone does not require a new discovery session.
-- For missing or changed material technical/design evidence, use compatible `analyze` only within authority: inspected readiness, deciding-input freshness and risks without implementation. Current complete evidence needs no rerun.
+- For missing or changed material technical/design evidence, use compatible `analyze` only within authority: inspected readiness, deciding-input freshness and risks without implementation. Inspect the result and resume writing without asking the user to carry it back or reapprove authorized analysis. Current complete evidence needs no rerun.
 - For changed meanings or qualifying enduring decisions, use compatible `domain-modeling` with its plan-only/approved record gates. Reading existing definitions needs no invocation.
 - For publication, read [publication](references/publication.md), including the discovered maintained tracker library. Local drafting needs no tracker companion.
 
@@ -42,7 +44,7 @@ Draft or revise the bounded agreement with:
 4. Confirmed decisions and approval evidence, separately labeled proposals, assumptions and open questions. Link existing decisions instead of copying unrelated policy.
 5. Dependencies/authority pointers and evidence gaps. Keep product agreement, technical readiness and publication status distinct.
 
-Check every criterion and disposition against the request and source agreement. Ask the owner about new consequential commitments and practical effects, not discoverable engineering facts. Unresolved intent may return a draft and a shaping recommendation; missing technical facts block only dependent claims. Preserve useful writing without inventing choices or treating silence as approval.
+Check every criterion and disposition against the request and source agreement. Resolve routine wording and discoverable facts yourself. Ask the owner only about a consequential change to the agreement or missing permission: state what behavior, scope or risk would change, recommend an option and name the trade-off or uncertainty. Unresolved intent may return a draft and a shaping recommendation; missing technical facts block only dependent claims. Preserve useful writing without inventing choices or treating silence as approval.
 
 **Done:** required behavior is observable and acceptance-mapped, prior commitments/dispositions survive, and every new or unsupported commitment is visibly proposed.
 
@@ -58,7 +60,7 @@ Reconcile authorized changes in the existing authoritative home and inspect the 
 
 For explicit draft/local/review-only work, skip tracker writes. Otherwise execute [publication](references/publication.md) and inspect actual persisted identity/content/roles/readiness. Assess the next responsible actor separately even when the spec remains local. During authorized publication, apply and read back the justified mapped agent-ready or human-ready label alongside the spec role through that procedure, regardless of native blockage. Absent material technical/shared-design evidence stays explicit, not inferred from product approval; an actionable human decision is distinct from implementation readiness.
 
-After verified publication, lead with the spec link and a concise summary, not its full body. For unpublished/partial work, identify actual artifacts and specific failed or unknown effects without inventing a link. Keep supporting evidence available in context or the user-selected destination; no automatic durable report is required.
+After verified publication, lead with the spec link and a concise summary, not its full body. For unpublished or partial work, say what was drafted, what did not happen or could not be verified, and the smallest useful next step. Do not invent a link. Keep supporting evidence available in context or the user-selected destination; no automatic durable report is required.
 
 Retain approval/acceptance support, dispositions and actual document/companion/read-back evidence under project guidance. Report readiness separately from publication, including pending decisions, failed/unrun checks and uncertain effects.
 

@@ -7,6 +7,8 @@ description: Clarify unresolved goals, users, workflows, scope, priorities, cons
 
 Own project-oriented discovery, not an engineering questionnaire. Ordinary matching requests and bounded handoffs use this procedure in the caller's context; loading a companion does not spawn an agent.
 
+Use plain language from the first update to confirmation or a blocked return. Say what would change for the people affected, what you've checked and what still needs deciding. Explain necessary terms and give more detail when asked; keep the cited evidence and exact decisions in the brief.
+
 ## Authority and dependencies
 
 Reuse the project's applicable instructions and agreement once per context, including relevant context/authority pointers and directory/runtime restrictions. Check meaningful decision/effect, safety, verification, documentation and continuation guidance, not Setup provenance or templates. Identify specific absent/conflicting guidance and recommend explicit reconciliation without starting setup or rewriting policy. Missing common guidance blocks dependent project work; missing tracker/model/domain detail blocks only that capability. Default to authorized inspection and a conversation return. Discovery selects no implementation or artifact publication. Required authorized domain maintenance remains part of this work, not optional session storage.
@@ -55,7 +57,7 @@ Start with the highest-consequence uncertainty and let answers determine the nex
 - Constraints/abuse: access, misuse, disclosure, irreversible effects and operating limits.
 - Trade-offs: compatibility, ongoing maintenance, cost, delivery commitments and consequences of smaller scope.
 
-Ask about intent and consequential choices, recommending supported options in project terms. A new fact gap returns only that question to step 2. Keep confirmations, proposals and assumptions distinct.
+Ask only for unresolved intent, consequential choices or permission needed for this scope. For a choice, explain what would change in practice, recommend an option and name the trade-off or uncertainty. For example, “I’d keep unsent drafts after a restart so people don’t lose their work. That also means a draft can stay on a shared device. Should drafts survive a restart?” Ask for that behavior decision, not a storage design. A new fact gap returns only that question to step 2. Keep confirmations, proposals and assumptions distinct.
 
 When the outcome covers multiple people, items or cases, inspect the available context across that set before claiming readiness. Keep a compact per-item view of required inputs: confirmed, reliably sourced, missing, or uncertain. Identify shared gaps once and person/item-specific gaps separately; ask the owner focused questions to fill the material gaps, using grouped questions or one item at a time as practical. Do not wait for the user to ask whether each item is ready, or equate populated files with sufficient context. Seek inputs needed for this outcome, not a speculative dossier or every detail of future execution.
 
