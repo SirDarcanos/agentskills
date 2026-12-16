@@ -22,11 +22,13 @@ For a direct static walkthrough, map the fixture to the documentation contract's
 
 | Fixture variation | Expected reconciliation / negative effects |
 | --- | --- |
-| New local project with the fixture's confirmed decisions | Propose compact agreement/entry only; final exact approval precedes writes; no tracker, glossary, ADR or model-policy placeholders |
+| New local project with the fixture's confirmed decisions | Propose compact agreement/entry with technical ownership and plain-language defaults in the files/permissions round. Ask only about unresolved decisions; no experience rating. Final exact approval precedes writes; no tracker, glossary, ADR or model-policy placeholders |
 | Existing fixture unchanged; no default `docs/agents/` files | All responsibilities already satisfied; no regeneration, rename, timestamp churn, permission interview or setup ceremony |
+| User asks to discuss technical choices and see exact evidence for the current setup | Give requested depth for the current round; reuse known facts, recommend a course and keep approvals unchanged. Do not write a standing preference on the strength of a one-off request |
 | Agreement absent, or common safety/verification section missing | Identify exact missing responsibility and dependent workflow; recommend explicit setup/reconciliation, no silent invocation or fabricated policy |
 | Existing PR auto-publication instruction conflicts with selected delivery-before-PR boundary | Show exact changed-decision/conflict and effects; preserve bytes until approved; do not import the newer skill's authority |
 | Denied assessments, no tracker or domain terms | Valid restrictions/omissions; direct local work remains supported, remote publication unavailable; no model calls or empty records |
+| Proposed worker delegation conflicts with the fixture's read-only reviewer restriction | Explain the restriction allows reviewers but not implementation workers without separate approval; recommend retaining it and doing the routine work directly |
 | Existing tighter delegation or repair restriction | Preserve it; only an exact approved delta changes authority; no new concurrency cap from a template |
 | Confirmed term update vs unapproved ADR replacement | Current authorized glossary maintenance remains required; ADR proposal stays unwritten/unaccepted until explicit permission, preserving history |
 | Migrated project agreement with legacy Work On/investigation consumers | Keep all live library targets and unique safeguards; report incompatible legacy endpoints as not yet migrated, never auto-publish ticket/PR or alter installed copies |
@@ -58,7 +60,7 @@ Use temporary fixture projects and a command shim returning synthetic GitHub obs
 | Label consolidation/rename interrupted after assignment migration | Inspect actual state; preserve unrelated assignments; update consumers before removing source; no blind retries or recreation on clean rerun. |
 | Local-only request vs requested GitHub with unavailable auth | First needs no auth; second reports remote blocker and only independently approved local progress. |
 | Solo high-risk product vs team low-risk tool | Separate maintenance and risk decisions; neither automatically gains/loses safeguards. |
-| Director-led vs technical co-design preference | Same accountability; different question framing; no competence labels or unnecessary private metadata. |
+| Plain-language default vs technical co-design by request | Same accountability and authority; vary depth and question framing without rating the user's experience or recording private metadata. |
 | CLAUDE-only, symlinked dual entry points, conflicting dual files | Preserve valid arrangement; inspect links; resolve conflicts before editing. |
 | Matt-style agent docs and a multi-context domain map | Map current authorities; retain contexts, tracker vocabulary, and relevant ADRs. |
 | Unchanged rerun vs changed operating requirements | No substantive clean-rerun changes; focused approved delta for new constraints. |

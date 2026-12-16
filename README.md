@@ -4,7 +4,7 @@
 
 The skills I use to take an idea through planning, coding, checks, and review. Describe what you want to your coding agent; these instructions help it work through the steps and bring important decisions back to you.
 
-You don't need to know how to design a database or write a test. You decide what the software should do, answer questions, and try the result.
+You decide what the software should do, weigh significant trade-offs, and approve changes that need your permission. The agent handles routine technical choices. You can ask to work through the design together or get more technical detail at any point.
 
 ## Get started
 
@@ -26,7 +26,7 @@ Choose your agent, installation destination, and the workflow skills, including 
 /setup-project
 ```
 
-It checks the project, asks how you want to work, and proposes changes for your approval. For GitHub projects, it also coordinates repository, security, and issue-tracker setup. Run it when establishing or updating project conventions, not before every feature.
+It checks the project and proposes working conventions for your approval, reusing decisions you've already made. For GitHub projects, it also coordinates repository, security, and issue-tracker setup. Use it to establish or update conventions; a project with compatible guidance doesn't need setup.
 
 **3. Describe your idea:**
 
@@ -58,7 +58,7 @@ You can name a skill directly or describe the job in ordinary language. You don'
 | You want to deliver a specification across its tasks | [`work-on-spec`](workflow/work-on-spec/) — give it the spec reference. It needs tracker access, separate coding-agent capability, and permission to use it. |
 | You want a review of existing changes | [`review-delivery`](workflow/review-delivery/) |
 
-For a small change, go straight to `work-on`. It brings in specialists when needed; you don't have to manage each handoff.
+For a small change, go straight to `work-on`. It's accountable for that change; `work-on-spec` is accountable for delivery across the specification. If the lead uses specialists within existing permissions, it checks their results and continues the agreed work without asking you to relay their findings. A skill you call directly handles just the task you requested.
 
 ### Bugs
 
@@ -80,7 +80,11 @@ It returns the diagnosis and evidence for a fix in conversation; no ticket or tr
 
 ## What to expect
 
-The agent should report missing tools, permissions, checks, or required independent review—not treat them as completed. Building does not grant permission to merge, deploy, or release. Skills and reviews can still miss problems; use qualified technical review for software handling sensitive data, money, or other high-stakes operations.
+From the first update to the final report, expect plain language about what matters: who is affected, what was checked, what is still uncertain, and what happens next. Important failures and safety warnings belong in the answer, not just in a log. The agent keeps exact technical evidence available and can explain it in more depth if you ask.
+
+For a routine choice, expect “I'll check what happens when someone cancels a booking,” not a request to choose a testing method. When a decision is yours, expect a recommendation and the trade-off: “I recommend letting people on the waitlist claim freed places themselves. Automatically booking the next person could help fill classes faster, but it might reserve a place they no longer want. Should people on the waitlist claim places themselves?”
+
+If a tool, permission, check, or required independent review is missing, the agent should explain what that prevents and recommend a next step. Building does not grant permission to merge, deploy, or release. Skills and reviews can still miss problems; use qualified technical review for software handling sensitive data, money, or other high-stakes operations.
 
 ## More
 

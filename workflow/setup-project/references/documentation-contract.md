@@ -8,7 +8,7 @@ Locate applicable entry-point, directory and organization rules. Map each respon
 
 | Responsibility | Meaningful common guidance | Load only for the relevant operation |
 | --- | --- | --- |
-| Context and decisions | Purpose, operating constraints, who confirms intent/consequential commitments; agents own routine engineering within scope | Product sources and affected domain records |
+| Context and decisions | Purpose, operating constraints, who confirms intent and consequential commitments; routine technical ownership and collaboration preferences | Product sources and affected domain records |
 | Requested effects | Allowed ordinary actions, restrictions, user-selected stages, branch and artifact-publication authority | Tracker destination/roles, settings and release procedures |
 | Safety | Preserve unrelated files, index state, modes, links and history; truthful evidence; unknown permission remains ungranted | Exact approvals for destruction, sensitive disclosure, spending, installation, credentials, merge, deployment or release |
 | Verification and review | Risk-appropriate checks; material missing/failed checks and unresolved material findings block acceptance; applicable independent review under the project's review contract; refresh affected evidence after changes | Method loops, full dirty-state review snapshots, repair progress checks and finite worker assignments |
@@ -26,7 +26,7 @@ For delivery, use progress-based repairs without a default round limit. Preserve
 Use guidance already available in context; read relevant authorities fully, not every optional record.
 
 1. Compare each responsibility with the requested operation. Record **already satisfied**, **missing**, **changed decision**, **conflict** or **unverifiable**, with its actual source and behavioral consequence. Existing equivalent prose is sufficient, even if Setup never produced it.
-2. Reuse compatible guidance without setup repetition or cosmetic rewriting. Missing common decision/safety/verification guidance blocks the dependent project workflow; ordinary skills explain the specific prerequisite and recommend explicit setup/reconciliation without starting it or inventing policy.
+2. Reuse compatible guidance without setup repetition or cosmetic rewriting. An unchanged agreement that already supports these defaults needs no change. Neither the lack of a dedicated collaboration section nor a different explicit collaboration preference blocks otherwise compatible work. Missing common decision/safety/verification guidance blocks the dependent project workflow; ordinary skills explain the specific prerequisite and recommend explicit setup/reconciliation without starting it or inventing policy.
 3. Missing tracker/model/domain detail blocks only that capability. A local project without a tracker supports planning, diagnosis and direct local work; publication needs a destination and authority. No model policy means no autonomous assessment permission; an explicit prohibition is valid guidance, not incompatibility.
 4. Propose only necessary deltas. A newer skill cannot import permissions or replace confirmed decisions. Existing conflicting guidance needs exact approval before reconciliation; unknown permission does not prevent unrelated read-only inspection.
 
@@ -52,11 +52,19 @@ A tracker may be a local task file; record its actual location and relationship 
 
 Do not create empty glossary, ADR, tracker or model-policy artifacts. A settled assessment prohibition can live in the agreement. Keep operating context out of domain records and private personal profiles out of repository guidance. Risk, maintenance resources and collaboration preference are separate facts, not team-size or competence stereotypes.
 
+### Technical ownership and communication
+
+Propose these defaults for new guidance and follow them in setup itself. Preserve existing project rules, settled preferences and required confirmations. Record only actionable preferences; a request for technical detail now is not a request to change project policy.
+
+- The lead owns routine design, implementation, checks, authorized coordination and in-scope repairs. Inspect specialist results and continue the authorized work; don't make the user pass findings between specialists. When used directly, a skill owns only its requested task. When delegated, it returns evidence to its lead without taking over the next stage or gaining new permissions.
+- Reuse prior answers and inspect authorized sources before asking. Ask about unresolved intent, product behavior, scope, significant cost or risk, or permission when the user needs to decide. Explain why it matters, recommend what to do, and state the trade-off or uncertainty. Don't ask the user to choose routine methods. If a capability is unavailable, explain what it prevents and recommend a next step.
+- Use plain language in updates, questions, findings, failures and completion. Say what happened or is proposed, who is affected, what was checked, what's uncertain, and what happens next when relevant. Make decisions, material blockers and safety warnings easy to find. Explain necessary terms and give technical detail or collaborate on technical choices when asked, without changing approval rules. Keep exact evidence, limits and requested formats in reports and handoffs; a check that wasn't run didn't pass. Don't require a fixed format for every response.
+
 ### Stage and authority wording
 
 For new guidance, propose the [ordinary-workflow default](discovery.md#ordinary-workflow-default) for approval, preserving existing restrictions on reruns. State the following boundaries in the agreement:
 
-- The user chooses stages; agents own routine methods, checks and authorized specialist coordination. Ask about unresolved intent, consequential scope/cost/risk and missing permission, not test seams or worker allocation.
+- The user chooses stages. Routine technical ownership does not grant authority for another stage or action.
 - Configured spec/ticket commands select scoped artifact publication without a second full-text approval of unchanged commitments. Draft/local/review-only requests override that default. New commitments, graph mutations and other consequential effects retain their exact approval gates; publication does not establish readiness.
 - Ordinary delivery returns verified/partial/blocked results before PR preparation/publication. Offer the next stage without starting it. A later selected PR stage reuses current evidence; explicit compound requests may select multiple stages. Branch/commit/push permission is not PR or merge permission.
 - Persistence is user-directed. Do not require handoffs, tickets, draft PRs or durable run reports merely because a session may end. Active owners, uncertain operations and repair/model usage still need safe accounting; a new session cannot assume unavailable conversation history or reset allowances.

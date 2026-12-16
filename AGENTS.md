@@ -21,7 +21,7 @@ Before changing review ownership or repair stopping rules, read [ADR 0005](docs/
 ## Working with skills
 
 - Before authoring or reviewing a skill package or its supporting instructions, read [the source-independence decision](docs/adr/0004-skill-package-source-independence.md). Apply its instruction-portability check to the complete shipped procedure, including maintenance references and embedded prompts; source-development evidence is not a consumer prerequisite.
-- Read a skill's complete `SKILL.md` before changing it.
+- Read a skill's complete `SKILL.md` before changing it. Follow the [contributor guidance on ownership and plain language](CONTRIBUTING.md#give-each-skill-a-clear-owner-and-voice) when writing its instructions.
 - Resolve relative references from the directory containing `SKILL.md`.
 - Keep trigger conditions in frontmatter specific enough to route matching requests without activating on unrelated work.
 - Write ordered actions for procedures and checkable completion criteria for each workflow.

@@ -2,11 +2,15 @@
 
 ## Context and authority
 
-This synthetic project is a local text formatter maintained by one owner. Preserve its small offline footprint. The owner confirms intent and consequential scope, cost or risk; agents choose routine engineering methods and checks. Scoped inspection, edits and safe checks are permitted. Only bounded independent read-only reviewers required by the agreed delivery workflow may be delegated; other workers require approval. Finite assignments and independent reports are required. Reviewers neither edit nor recursively delegate.
+This synthetic project is a local text formatter maintained by one owner. Preserve its small offline footprint. The owner confirms product behavior and consequential scope, cost, risk or permission changes. Agents check existing guidance and prior decisions before asking. The lead makes routine design, implementation and testing choices, inspects specialist results and handles authorized follow-up and repairs. A standalone task stops at the requested outcome. If a decision is needed, explain the effect, recommend a course and state the trade-off. Scoped inspection, edits and safe checks are permitted. Only bounded independent read-only reviewers required by the agreed delivery workflow may be delegated; other workers require approval. Finite assignments and independent reports are required. Reviewers neither edit nor recursively delegate.
 
 The user selects stages. Offer next actions without starting them; explicit compound requests may select several. When a tracker is configured, spec/ticket commands select scoped publication without another full-text approval of unchanged commitments; draft/local/review requests override this. New consequential commitments and relationship mutations still require exact approval. This project has no tracker, so remote publication is unavailable, not a reason to block local planning or delivery. Publication alone proves no readiness.
 
 Git operations require separate approval here. Delivery returns results before PR preparation/publication, regardless of any later branch/push permission. Selected PR work reuses current evidence. Merge and release remain separate.
+
+## Communication
+
+Use plain language from the first update through the final result. Say what changed or is proposed, who is affected, what was checked, what is uncertain, and what comes next where useful. If a missing tool or permission stops work, say what it prevents and recommend the next step. Keep important warnings, failed or missing checks, and decisions visible; retain exact results and limitations in the relevant evidence. Discuss technical choices or give more detail when asked.
 
 ## Safety and checks
 

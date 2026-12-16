@@ -6,7 +6,9 @@ One explicit command to establish a project's operating context, agent instructi
 /setup-project
 ```
 
-The agent inspects first, then confirms one short step at a time: target and Git; files and permissions; history and safeguards; labels and tracker. It waits for each answer before advancing and asks briefly before applying the agreed steps, then verifies the result. It adapts to project risk, resources, and collaboration preferences independently: neither solo nor corporate work implies a fixed architecture.
+The agent inspects first, then confirms one short step at a time: target and Git; files and permissions; history and safeguards; labels and tracker. It waits for each answer before advancing and asks briefly before applying the agreed steps, then verifies the result.
+
+For new guidance, setup proposes that the agent handle routine technical choices and explain progress and results in plain language. You decide what to build and approve consequential changes. Setup reuses existing collaboration preferences and treats them separately from project risk and resources.
 
 ## Output
 
