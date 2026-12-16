@@ -15,7 +15,7 @@ Read when changing or exercising [Write Spec](../SKILL.md), including [publicati
 | Case | Inspectable outcome |
 | --- | --- |
 | Configured agreed-plan command | Publish/read back the actual specification and mapped role; return link plus concise summary, with zero duplicate full-text approval or unsolicited tickets |
-| Explicit draft/local/review-only request | No tracker writes; return the selected draft/review, not a publication claim |
+| Explicit draft/local/review-only request | No tracker writes; summarize whose behavior the draft describes and what remains unsettled, retain exact acceptance IDs in the draft, and say it was not published |
 | Missing access/destination/authority | Specific publication blocker and preserved useful writing, no forced plan interview or implementation |
 | Ordinary agreed input / existing discovery brief | Faithful spec with behavior, rationale, exclusions, limitations and acceptance IDs; no forced Shape Work session |
 | Current evidence / changed deciding input | Reuse complete current findings without calls; invalidate only dependent claims when inputs change, retain unaffected intent and old evidence |

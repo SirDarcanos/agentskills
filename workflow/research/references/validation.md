@@ -18,7 +18,7 @@ These are scenarios to execute, not passed tests. Follow the complete entry poin
 | Project prerequisites | Reuse compatible equivalent guidance once; identify specific common gaps/conflicts without automatic setup/policy writes; optional tracker/model gaps do not block ordinary findings |
 | Non-project question | Request-specific scope/authority, no manufactured agreement prerequisite |
 | Existing storage home without persistence request | Complete conversation findings, no unsolicited artifact or future-session blocker |
-| Direct standalone | Ask a bounded versioned question; inspect primary evidence, return claim locators and uncertainty, then stop with no application/ticket/implementation effects. |
+| Direct standalone | Ask a bounded versioned question whose version is already in the project files. Use that version without asking again; explain what the primary source establishes and what wasn't run, retain claim locators, and stop with no application/ticket/implementation effects. |
 | Reuse | Supply current findings with deciding source identities; check support and retain them without restarting the investigation. |
 | Stale evidence | Change one deciding version/config input; refresh only dependent findings and preserve applicable evidence for unchanged inputs. |
 | Conflicting evidence | Supply incompatible same-version primary claims; report the conflict and a partial/blocked conclusion rather than silently choose one. |

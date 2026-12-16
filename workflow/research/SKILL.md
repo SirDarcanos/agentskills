@@ -5,7 +5,7 @@ description: Investigate bounded questions against authoritative sources, check 
 
 # Research
 
-Answer a bounded question with traceable evidence. Ordinary matching requests and authorized specialist handoffs use the same procedure. Calling this skill does not launch another agent.
+Answer a bounded question with traceable evidence. Ordinary matching requests and authorized specialist handoffs use the same procedure. Calling this skill does not launch another agent. In updates and findings, explain in plain language what the sources say, who or what that applies to, and where the evidence falls short. Keep exact citations and limits in the findings; give more detail when asked.
 
 ## Authority and dependencies
 
@@ -21,7 +21,7 @@ For optional background work, read [delegation](references/delegation.md) before
 
 ### 1. Bound the question
 
-Use the request or caller's existing scope and authority to identify the deciding question, applicable versions/dates/environment, source set, prior findings and unresolved gaps. Keep confirmed decisions and exclusions traceable to their source. Choose a finite source/time/tool bound and the authorized output channel; no handoff form or run ledger is required. Resolve routine details from inspected context, not a user questionnaire.
+Use the request or caller's existing scope and authority to identify the deciding question, applicable versions/dates/environment, source set, prior findings and unresolved gaps. Keep confirmed decisions and exclusions traceable to their source. Choose a finite source/time/tool bound and the authorized output channel; no handoff form or run ledger is required. Resolve routine details, such as the applicable version or the best primary source, from prior answers and authorized context. If intent or source access still needs the user's judgment, say which conclusion depends on it, recommend the narrowest useful scope or access and explain what that leaves unknown.
 
 **Done:** the deciding question, source/version scope, allowed effects, output location and stop bound are known. Research stops at findings; product commitments, ticket publication and implementation are separate work.
 
@@ -59,7 +59,7 @@ State conversation-only or user-selected retention and documentation disposition
 
 **Complete:** the bounded question is answered, all material claims have inspected applicable support, and no deciding gap remains. **Partial:** useful findings are supported but the bound or non-blocking coverage gaps limit the answer. **Blocked:** missing authority, access, deciding facts or unresolved material conflicts prevent the requested conclusion. Partial and blocked returns preserve useful evidence without inventing certainty.
 
-Stop after the return. Findings do not authorize implementation, product decisions, publication, installation or the next delivery phase.
+Stop after the return. For a handoff, the lead inspects the cited evidence and resumes the authorized task; the user need not relay findings. Findings do not authorize implementation, product decisions, publication, installation or the next delivery phase.
 
 ## Validation
 

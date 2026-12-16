@@ -17,6 +17,7 @@ Use direct in-session walkthroughs or separately authorized agents, labeling whi
 | Case | Inspectable result |
 | --- | --- |
 | Non-technical feature conversation | Manageable rounds on goal/users/priority/constraints/success; explain consequential options in user/scope/cost/risk terms, not seams or internal abstractions; stop only when every relevant concern is decided or explicitly dispositioned |
+| Decide whether unsent drafts survive a restart | Reuse the current behavior from project evidence, explain the effect on people returning to their work and people sharing a device, then ask for the behavior decision with a recommendation and its trade-off. Do not ask the user to select a storage design; record the choice as proposed until confirmed |
 | Thoroughness versus pacing | Several rounds leave a relevant recovery question unresolved; continue with that question, reusing settled answers and investigating discoverable facts. An explicit session limit returns remaining concerns, not a complete agreement |
 | Recorded details but shared workflow questions remain | Acknowledge settled details, say Still shaping, and ask the next specific questions in the same response. Document/link success is not a closing signal; the user never needs to prompt for remaining questions |
 | Brief broad answer leaves priorities or exception behavior ambiguous | Test with a concrete workflow/example and relevant exception/trade-off; ask focused follow-ups until consequential ambiguity is resolved, without reopening settled details or inventing requirements |

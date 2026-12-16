@@ -7,6 +7,8 @@ description: Investigate a reported defect and return supported diagnosis, repro
 
 Own bounded reproduction and cause diagnosis. Ordinary matching requests and authorized bounded handoffs use this procedure. Supported diagnosis can complete in conversation without tracker access, Write Tickets or publication. Reuse a complete current investigation rather than repeating it because delivery starts. Explicit compound requests can continue to their selected ticket/delivery owner; this procedure ships no product fix.
 
+In updates and the return, lead with what people are seeing and who is affected. Say what you've observed, what might explain it and what you've actually established. Explain material risks, missing checks and the next step in plain language; keep exact reproduction details, command results and limits with the diagnosis, and give technical depth when asked.
+
 ## Authority and dependencies
 
 Reuse the target project's applicable instructions and agreement once per context, including relevant context/authority and directory/runtime restrictions. Check meaningful decision/effect, safety, verification, documentation and continuation guidance, not Setup provenance or a fixed layout. Missing or materially conflicting guidance blocks dependent project work: name the gap and recommend explicit reconciliation without starting setup or rewriting policy. Tracker-specific gaps affect only requested tracker work.
@@ -24,7 +26,7 @@ For changes or validation read [validation](references/validation.md).
 
 ## 1. Bound the report and reuse current evidence
 
-Identify the actual target, reported expected/actual behavior, impact and intended contract source. Record agreement/acceptance references, relevant environment, exclusions, protected files, authority/approval source, prior findings and expected return. Clarify only missing consequential intent, access or permissions; investigate discoverable facts directly. A standalone bug needs no spec hierarchy.
+Identify the actual target, reported expected/actual behavior, impact and intended contract source. Record agreement/acceptance references, relevant environment, exclusions, protected files, authority/approval source, prior findings and expected return. Use prior answers and authorized project evidence to establish expected behavior; choose routine diagnostic checks yourself. Ask only when the owner must resolve intent, a consequential behavior, scope or risk decision, or permission. Say what the choice would change, recommend a course and explain the uncertainty or trade-off. A standalone bug needs no spec hierarchy.
 
 Choose a finite diagnostic bound appropriate to the report: named paths/question, maximum attempts or time, and stopping conditions. Each experiment has a hypothesis, deciding observation and permitted effects. Stop earlier on unsafe execution, missing material capability or decisive evidence; exhausting the bound yields an honest partial/investigation result, not an unlimited loop.
 
@@ -48,7 +50,7 @@ Create probes or runnable reproduction artifacts only within approved diagnostic
 
 Trace the reproduced behavior through affected implementation and callers. Separate observations, hypotheses and established cause. For each material hypothesis choose a bounded discriminating check or inspection, record its result and rejected alternatives. Evidence must explain the causal path from trigger to actual behavior, not merely a suspicious line or correlation. A safe diagnostic intervention may support the cause, but its changed output is not a shipped fix or delivery acceptance.
 
-Identify affected source locations/revisions and scope of impact. When decisive source/version or readiness gaps remain, use the conditional companions with only the bounded question, current evidence, protected work and exact authority. Inspect their cited support and actual results on return; reuse them directly. Ask the agreement owner about consequential behavior changes rather than inventing expected behavior.
+Identify affected source locations/revisions and scope of impact. When decisive source/version or readiness gaps remain, use the conditional companions with only the bounded question, current evidence, protected work and exact authority. Inspect their cited support and actual results on return and resume the bounded diagnosis; do not make the user relay findings or approve authorized analysis again. If a probe or source is unavailable, state which conclusion it prevents and recommend the smallest useful next diagnostic action.
 
 End diagnostic probing when the cause is sufficiently established to bound a fix and regression strategy, or the diagnostic bound/capability limit is reached; then account for artifacts and return the evidence. Unresolved cause supplies attempted checks, remaining hypotheses, smallest next diagnostic action and owner. Confirmation alone is insufficient for an implementation-ready diagnosis.
 
@@ -86,4 +88,4 @@ Recommend the useful next step based on size, importance and remaining uncertain
 
 For an explicitly selected ticket stage, follow [ticket stage](references/ticket-stage.md) in this context without asking for another command. Report diagnostic readiness and actual ticket outcome separately: failed publication blocks the requested artifact, not an otherwise supported diagnosis. Honor draft/local overrides and declined publication.
 
-For explicit investigation-and-fix authority, hand the current complete diagnosis and original approved effects to a compatible delivery lead, without a ticket or another command. The lead checks deciding identities/build readiness and fills only actual gaps. Missing delivery capability blocks continuation, not diagnosis. Discovery or investigation alone grants no fix authority; this procedure stops before product repair.
+For explicit investigation-and-fix authority, hand the current complete diagnosis and original approved effects to a compatible delivery lead without requiring a ticket or another user command. The lead checks deciding identities/build readiness and fills only actual gaps. Missing delivery capability blocks continuation, not diagnosis. Discovery or investigation alone grants no fix authority; this procedure stops before product repair.
