@@ -9,8 +9,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [2.0.0] - 2026-12-28
 
-Compared with [1.6.0](https://github.com/SirDarcanos/agentskills/releases/tag/v1.6.0). The skills under **Added** appear in a published collection release for the first time, even if they were already on `main`.
-
 ### Breaking changes
 
 - Require existing project guidance for project-oriented writing, `ask-jev`, `ask-nimble` and `build-with-nimble`; non-project supplied-text writing and named assessments remain available without setup, and model permissions stay unchanged. ([#141](https://github.com/SirDarcanos/agentskills/issues/141))
@@ -19,17 +17,14 @@ Compared with [1.6.0](https://github.com/SirDarcanos/agentskills/releases/tag/v1
 
 ### Added
 
-- Publish native plugins for the full collection. Public fresh installs passed in Claude Code and Codex CLI; updates were verified in a local release simulation. The `npx skills` route remains available. ([#165](https://github.com/SirDarcanos/agentskills/issues/165), [#168](https://github.com/SirDarcanos/agentskills/issues/168))
-- Publish `setup-project`, `shape-work`, `research`, `analyze`, `domain-modeling`, `write-spec`, `write-tickets`, and `investigate-bug` for project setup, discovery, diagnosis, and planning. ([#8](https://github.com/SirDarcanos/agentskills/issues/8), [#14](https://github.com/SirDarcanos/agentskills/issues/14), [#132](https://github.com/SirDarcanos/agentskills/issues/132))
-- Publish `work-on`, `work-on-spec`, `review-delivery`, `pr`, and `resolve-merge-conflicts` for delivery, independent review, pull requests, and conflict resolution. ([#14](https://github.com/SirDarcanos/agentskills/issues/14), [#48](https://github.com/SirDarcanos/agentskills/issues/48), [#110](https://github.com/SirDarcanos/agentskills/issues/110))
-- Publish five implementation methods: `build-and-check`, `acceptance-first`, `characterize`, `prototype`, and `tdd`. ([#136](https://github.com/SirDarcanos/agentskills/issues/136))
-- Publish `handoff`, `what-now`, and `writing-for-agents` for session transfers, next-step recommendations, and writing agent instructions. ([#102](https://github.com/SirDarcanos/agentskills/issues/102), [#111](https://github.com/SirDarcanos/agentskills/issues/111), [#112](https://github.com/SirDarcanos/agentskills/issues/112))
-- Publish `ask-clef`, `ask-clef-flash`, and `ask-pplx` for evidence-backed local model judgments. Add a shared 100-case decision-model benchmark. ([#141](https://github.com/SirDarcanos/agentskills/issues/141), [#172](https://github.com/SirDarcanos/agentskills/issues/172))
+- Add native plugins for the full collection in Claude Code and Codex CLI. Fresh public installs passed in both clients; updates were tested in a local release simulation. The `npx skills` route remains available. ([#165](https://github.com/SirDarcanos/agentskills/issues/165), [#168](https://github.com/SirDarcanos/agentskills/issues/168))
 
 ### Changed
 
-- Make agents responsible for routine technical choices and have them explain decisions and blockers in plain language without losing evidence or changing required output formats. ([#174](https://github.com/SirDarcanos/agentskills/issues/174), [#178](https://github.com/SirDarcanos/agentskills/issues/178))
-- Continue repairs while they make measurable progress within scope, and choose tests for the regressions they catch rather than how many they add. ([#180](https://github.com/SirDarcanos/agentskills/pull/180), [#186](https://github.com/SirDarcanos/agentskills/pull/186))
+- Have agents investigate before asking, make routine technical decisions, and explain blockers in plain language without changing required output formats. Maintainers still decide scope and approvals. ([#174](https://github.com/SirDarcanos/agentskills/issues/174), [#178](https://github.com/SirDarcanos/agentskills/issues/178))
+- Reuse existing project guidance across planning, delivery, and handoff instead of requiring a new setup or a saved report for every session. ([#132](https://github.com/SirDarcanos/agentskills/issues/132))
+- Combine independent reviews into one verdict and continue repairs while they make measurable progress within scope. ([#180](https://github.com/SirDarcanos/agentskills/pull/180))
+- Choose tests for the regressions they catch. Reuse existing coverage without dropping checks that guard against different failures. ([#186](https://github.com/SirDarcanos/agentskills/pull/186))
 - Let `implementation-preflight` route branch preparation independently of the implementation command, skill, or workflow. ([#160](https://github.com/SirDarcanos/agentskills/issues/160))
 - Let policy-authorized `ask-jev` and `ask-nimble` assessments run within shared budgets and existing permission gates, alongside explicit requests. ([#52](https://github.com/SirDarcanos/agentskills/issues/52), [#53](https://github.com/SirDarcanos/agentskills/issues/53))
 - Let `github-repo-setup` configure existing repositories and accept approved setup handoffs while preserving unrelated settings. ([#10](https://github.com/SirDarcanos/agentskills/issues/10))
