@@ -2,7 +2,7 @@
 
 Choose one route per agent. Native plugins install the **complete collection** from `workflow/`, `writing/` and `models/` as **Agent Skills**, plugin identifier `agentskills`. The [skill catalog](skills.md) describes individual requirements. Bundling model skills does not invoke them.
 
-> **Prepublication:** the native catalogs currently select unpublished `v2.0.0`. Do not run the native install examples yet: they cannot fetch that release. Claude Code **2.1.263** and Codex CLI **0.163.0** installed and updated the full collection in an isolated local release simulation under [#168](https://github.com/SirDarcanos/agentskills/issues/168); interactive reload and skill discovery were also checked in isolated signed-in sessions. The public release route remains unverified. Use the [general route](#general-route-and-editable-copies) meanwhile. After the remaining gates clear, publication and catalog promotion make native plugins the recommended full-collection route for these clients.
+> **Availability:** the public plugin route requires a [published release](https://github.com/SirDarcanos/agentskills/releases) at `v2.0.0` or later. If no native release is available, use the [general route](#general-route-and-editable-copies). Claude Code **2.1.263** and Codex CLI **0.163.0** installed and updated the full collection in an isolated local release simulation under [#168](https://github.com/SirDarcanos/agentskills/issues/168). Interactive reload and skill discovery were checked in isolated signed-in sessions; public delivery is tracked separately.
 
 Installation supplies instructions and resources, not dependencies, credentials, model services or permissions. It does not set up a project, start services or grant approval to execute scripts. Review sources and client trust prompts before confirming installation. Local project policy and each skill's invocation gates still apply.
 
@@ -31,7 +31,7 @@ The bootstrap has no previous native release: until `v2.0.0` exists and its rele
 
 ## Claude Code
 
-**After the prepublication gate above is cleared:**
+**After a native release is available:**
 
 1. In your terminal, register the catalog and install its full-collection entry (user scope):
 
@@ -64,7 +64,7 @@ The bootstrap has no previous native release: until `v2.0.0` exists and its rele
 
 ## Codex CLI
 
-These commands were executed on Codex CLI **0.163.0** against a disposable local release simulation. They remain unavailable for the public bootstrap until publication. Check `codex plugin --help` and `codex plugin marketplace --help`; if your version lacks the commands, use the general route. Earlier versions and interactive browser installation were not tested. Do not invent a `codex plugin update` command.
+These commands were executed on Codex CLI **0.163.0** against a disposable local release simulation. Use them against the public catalog only after a native release is available. Check `codex plugin --help` and `codex plugin marketplace --help`; if your version lacks the commands, use the general route. Earlier versions and interactive browser installation were not tested. Do not invent a `codex plugin update` command.
 
 1. Register the repository-hosted `.agents/plugins/marketplace.json` catalog:
 

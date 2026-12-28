@@ -10,7 +10,7 @@ You decide what the software should do, weigh significant trade-offs, and approv
 
 **1. Choose your installation route:**
 
-Native plugins install the complete **Agent Skills** collection (`agentskills`) and are the intended recommended route for Claude Code and Codex CLI once released. **They are not available yet:** the catalogs target unpublished `v2.0.0`. Isolated Claude/Codex installation, update and skill discovery checks passed. Public delivery has not been verified. See the [installation guide and support matrix](docs/installation.md) for native commands, Copilot/VS Code plugins, Gemini direct skills, updates and safe migration.
+Native plugins install the complete **Agent Skills** collection (`agentskills`) for Claude Code and Codex CLI. The public route requires a [published 2.0.0 or later release](https://github.com/SirDarcanos/agentskills/releases); use the general route below if no native release is available. Isolated Claude and Codex installation, update and skill discovery checks passed. Check the support matrix for public delivery status. See the [installation guide and support matrix](docs/installation.md) for native commands, Copilot/VS Code plugins, Gemini direct skills, updates and safe migration.
 
 For now, or for selective/editable copies, use a skills-capable agent plus Node.js/`npx` and install from your terminal:
 
