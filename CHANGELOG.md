@@ -7,8 +7,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [2.0.0] - 2026-12-28
-
 ### Breaking changes
 
 - Require existing project guidance for project-oriented writing, `ask-jev`, `ask-nimble` and `build-with-nimble`; non-project supplied-text writing and named assessments remain available without setup, and model permissions stay unchanged. ([#141](https://github.com/SirDarcanos/agentskills/issues/141))
@@ -17,7 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Add `ask-pplx` for bounded evidence-backed text and image judgments with local Perplexity Decider through Ollama, with explicit/policy authorization and offline validation. ([#172](https://github.com/SirDarcanos/agentskills/issues/172))
-- Add release-pinned plugins for the full collection, with native install, update and migration guidance and isolated Claude Code and Codex CLI verification. ([#165](https://github.com/SirDarcanos/agentskills/issues/165), [#166](https://github.com/SirDarcanos/agentskills/issues/166), [#167](https://github.com/SirDarcanos/agentskills/issues/167), [#168](https://github.com/SirDarcanos/agentskills/issues/168))
+- Add release-pinned plugins for the full collection, with native install, update and migration guidance and isolated Claude Code and Codex CLI verification; public delivery is not yet verified. ([#165](https://github.com/SirDarcanos/agentskills/issues/165), [#166](https://github.com/SirDarcanos/agentskills/issues/166), [#167](https://github.com/SirDarcanos/agentskills/issues/167), [#168](https://github.com/SirDarcanos/agentskills/issues/168))
 - Add `what-now` for explicitly requested, installed-skill recommendations that respect project rules and stop before workflow execution. ([#112](https://github.com/SirDarcanos/agentskills/issues/112), [#142](https://github.com/SirDarcanos/agentskills/issues/142))
 - Add `writing-for-agents` for project-guided or standalone supplied-text instruction writing, preserving meaning and authority with project-shipped companions only. ([#111](https://github.com/SirDarcanos/agentskills/issues/111), [#141](https://github.com/SirDarcanos/agentskills/issues/141))
 - Add `resolve-merge-conflicts` for project-agreement-aware merge/rebase resolution, protected unrelated work, relevant checks and decision pauses for unsafe continuation. ([#110](https://github.com/SirDarcanos/agentskills/issues/110), [#136](https://github.com/SirDarcanos/agentskills/issues/136))
