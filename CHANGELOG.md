@@ -9,8 +9,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [2.0.0] - 2026-12-28
 
-Compared with [1.6.0](https://github.com/SirDarcanos/agentskills/releases/tag/v1.6.0). The skills under **Added** appear in a published collection release for the first time, even if they were already on `main`.
-
 ### Breaking changes
 
 - Require existing project guidance for project-oriented writing, `ask-jev`, `ask-nimble` and `build-with-nimble`; non-project supplied-text writing and named assessments remain available without setup, and model permissions stay unchanged. ([#141](https://github.com/SirDarcanos/agentskills/issues/141))
