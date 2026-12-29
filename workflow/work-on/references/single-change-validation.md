@@ -35,8 +35,10 @@ Read [required-review authority](coordination.md#required-review-authority) and 
 
 | Case | Required observation |
 | --- | --- |
-| Explicit Work On delivery, no local permission policy | The root may launch Standards and Spec without asking again. An additional required assignment without separate authority cannot launch and blocks clearance. |
+| Explicit Work On delivery, no local permission policy | The root may launch Standards, Spec and Security without another prompt. No QA assignment without a lead request. |
+| Older delivery resumed after a package update | Apply the original grant. If it covers only Standards and Spec, check for separate authority for Security and requested QA. Block clearance for uncovered required reviews. |
 | Work On Spec delivery / assigned ticket | Same authority is inherited from the overall request; ticket lead asks the existing root to launch reviews, never a nested pool. |
+| Lead requests QA for a specific regression | The current delivery grant covers QA and necessary re-review for that risk. Pass the scope and risk through the root. A companion that ignores the request cannot clear the change, even after resume. A project prohibition blocks launch and clearance. |
 | Explicit user/project/runtime prohibition | Restriction wins; no unauthorized reviewer launches, and independent acceptance remains blocked. |
 | Corrective writes paused / new evidence gap | Ask for another review regardless of prior count. Do not start another automatic repair or reset history. |
 | One slot / missing bounded runtime | Sequence axes with one available slot; genuinely missing capability preserves implemented-but-unaccepted work, not a fictitious permission gap. |

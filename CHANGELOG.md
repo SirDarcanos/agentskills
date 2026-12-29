@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Authorize required read-only reviews with delivery requests, including Security and any independent QA the technical lead requests for a specific regression risk. ([#190](https://github.com/SirDarcanos/agentskills/issues/190))
+
 ## [2.0.0] - 2026-12-28
 
 ### Breaking changes

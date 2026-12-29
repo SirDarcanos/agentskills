@@ -307,8 +307,10 @@ class PortableAuthorityInstructions(unittest.TestCase):
         self.assertNotIn("Delegation is optional and separately authorized.", entry)
         self.assertNotIn("destructive operations, delegation, account changes", entry)
         for clause in ("explicit user delivery request", "`work-on` or `work-on-spec`",
-                       "authorizes only the bounded read-only Standards and Spec reviewer contexts",
-                       "without another permission prompt", "Additional assignments require separate authority",
+                       "all required independent, read-only reviews", "Standards, Spec and Security",
+                       "QA only when the technical lead requests it for a specific regression risk",
+                       "without another permission prompt", "outside the original grant",
+                       "standalone review caller must establish its own review permission",
                        "do not launch the uncovered assignment", "return Blocked", "cannot expand this grant",
                        "no repository-local standing permission", "Explicit user/project/runtime restrictions",
                        "configured agent runtime", "root",
@@ -329,6 +331,9 @@ class PortableAuthorityInstructions(unittest.TestCase):
         self.assertIn("not an ordinary-entry prerequisite", entry)
         self.assertIn("Reopen only affected implementation, checks and review", completion)
         self.assertIn('consolidated verdict', entry)
+        self.assertIn('any QA request and carry it through resume and re-review', entry)
+        self.assertIn('prior checkpoint history and any QA request', entry)
+        self.assertIn('block clearance if the companion cannot require and account for a separate, current QA report', entry)
         self.assertIn('a current **Clear** verdict', completion)
         self.assertIn('It determines which assignments need renewal', completion)
         self.assertIn('Review rounds are uncapped', completion)

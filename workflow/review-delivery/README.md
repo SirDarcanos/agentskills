@@ -1,6 +1,6 @@
 # Review Delivery
 
-Get one verdict from independent **Standards**, **Spec** and **Security** reviews. Security checks documented obligations against existing evidence. The report groups duplicate findings, preserves each original and identifies what needs re-review. Scope includes committed changes, staged and unstaged work, and relevant untracked files. Pinned manifests and a final freshness comparison keep old reviews from covering new work.
+Get one verdict from independent **Standards**, **Spec** and **Security** reviews. Security checks documented obligations against existing evidence. The report groups duplicates, preserves each original and explains the evidence for disputed findings. Unresolved material disagreements block clearance. Scope includes committed changes, staged and unstaged work, and relevant untracked files. Pinned manifests and a final freshness comparison keep old reviews from covering new work.
 
 By default, the skill reviews uncommitted changes. You can also specify a commit, a branch to compare against, or a pull request by number or URL. For example, “Review my changes against `main`” or “Review PR #123.”
 
@@ -18,14 +18,16 @@ Alternatively, copy or link this entire directory, including its [MIT notice](LI
 
 ## Reviewer guides
 
-Each reviewer must read their entire assigned guide before deciding what applies: [Standards](references/reviewers/standards.md), [Spec](references/reviewers/spec.md) or [Security](references/reviewers/security.md). The lead checks the report against the guide. Missing or incomplete coverage blocks the verdict from clearing.
+The technical lead can request a separate [QA review](references/reviewers/qa.md) of a specific regression risk, even if no test files changed. For example, would the tests catch a retry sending a receipt twice? In standalone reviews the coordinating agent makes this call. Once requested, QA is required for that scope, including on re-review.
+
+Each reviewer must read their entire assigned guide before deciding what applies: [Standards](references/reviewers/standards.md), [Spec](references/reviewers/spec.md), [Security](references/reviewers/security.md) or [QA](references/reviewers/qa.md). The lead checks the report against the guide. Missing or incomplete coverage blocks the verdict from clearing.
 
 ## Requirements and limits
 
 Consume the target project's meaningful agreement and relevant instructions, independent of filenames or Setup origin. Missing common authority/safety/verification guidance gets a specific reconciliation recommendation, not automatic setup. Ordinary same-session reports may stay in conversation; persistence is user-selected. Active ownership, uncertain operations and spent allowances still require safe accounting.
 
 - File inspection and actual project instructions, approved spec/brief, raw verification evidence.
-- Permission and runtime support for distinct read-only reviewer contexts, independent of authors and each other's conclusions. Check each assignment against the delivery grant and applicable restrictions. The default delivery grant covers Standards and Spec only. Security requires separate user or project authority; without it, report Blocked. Do not ask again for permission already established. Standalone callers establish their own permission. They may run sequentially; finite bounds and separately inspectable results are required.
+- Permission and runtime support for distinct read-only reviewer contexts, independent of authors and each other's conclusions. An explicit delivery request under the current Work On rules covers required read-only reviews, including Security and any QA requested by the technical lead for that scope. Check the original grant and applicable restrictions; an older, narrower grant may need separate permission. Do not ask again for permission already established. Standalone callers establish their own permission. They may run sequentially; finite bounds and separately inspectable results are required.
 - Standalone review uses its own bounded root. For delivery handoffs, discover a compatible `work-on` conditional coordination library (not its delivery procedure or old universal contract) with shared capacity, root launch ownership, lifecycle and finding-lineage limits. Reading the library does not invoke delivery. Missing or incompatible library blocks delegated delivery review, not standalone review; no sibling layout is required.
 - Git for Git comparisons; an authorized before/after manifest outside Git.
 - Optional Python 3.9+ and Git for the shipped scope fingerprint helper. It uses only the standard library, captures explicit file paths and does not discover scope, run reviewers or repair findings.
