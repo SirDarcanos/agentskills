@@ -1,6 +1,6 @@
 {
   "name": "agentskills",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Reusable coding-agent workflows, writing guidance, and bounded model skills.",
   "author": {
     "name": "Nicola Mustone"
