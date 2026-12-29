@@ -306,6 +306,11 @@ class Coordination(unittest.TestCase):
         self.assertIn("review does not stop unrelated implementation", dispatch)
         self.assertNotIn("shared ceiling", entry)
         self.assertIn("local ticket passes do not establish", entry)
+        self.assertIn("require its separate qa report for clearance", entry)
+        self.assertIn("preserve it through resume and re-review", aggregate)
+        self.assertIn("a ticket's qa report does not cover the integrated change", aggregate)
+        self.assertIn("requires a separate qa report for that scope", aggregate)
+        self.assertIn("block clearance if it cannot", aggregate)
         prerequisites = entry.split('## 1.', 1)[0]
         for rule in ('before dispatch', 'progress-based repair and cumulative scope checks',
                      'without a default attempt cap', 'consolidated verdict with original reports',

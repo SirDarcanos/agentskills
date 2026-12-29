@@ -5,7 +5,7 @@ description: Review a change, commit, branch or pull request against project sta
 
 # Review delivery
 
-Own the independent review from scope selection through one review verdict. The caller supplies the change and evidence, not a reviewer list. Standalone review stops at the report. Do not repair files, accept delivery, publish, close issues or change installed skills. Loading this package grants no delegation, disclosure, spending or mutation permission.
+Own the independent review from scope selection through one review verdict. The delivery lead supplies the change, evidence and any request for independent QA, not a reviewer list. Standalone review stops at the report. Do not repair files, accept delivery, publish, close issues or change installed skills. Loading this package grants no delegation, disclosure, spending or mutation permission.
 
 Resolve the scope and plan assignments within the request and its authority. Inspect sources and reuse prior answers before asking for material missing intent or permission. Say what the missing input prevents, recommend the smallest way to resolve it and explain any trade-off. In standalone updates, say what can be assessed, what's uncertain or blocked and what would let review continue.
 
@@ -25,7 +25,7 @@ Apply the full [scope contract](references/scope.md). Inspect or establish the c
 
 ## 3. Coordinate independent review
 
-Read [the entire reporting contract](references/report.md) before preparing assignments. Use its roster to resolve each reviewer's guide. Include the [complete-read rule](references/report.md#complete-read-rule) in every assignment and require the reviewer to read its own guide in full before inspecting the change. Plan one fresh read-only context per required assignment, subject to [evidence reuse](references/handoff.md#3-reuse-and-invalidate-evidence). Have the authorized root reserve and launch each assignment under the existing limits. Sequence them when only one slot is free. Do not create another pool, delegate recursively or invoke optional assessments.
+Read [the entire reporting contract](references/report.md) before preparing assignments. Apply the [QA decision](references/handoff.md#2-resolve-conditional-coordination) for this scope, including any earlier request. Use the roster to resolve each required guide. Include the [complete-read rule](references/report.md#complete-read-rule) in every assignment and require the reviewer to read its own guide in full before inspecting the change. Plan one fresh read-only context per required assignment, subject to [evidence reuse](references/handoff.md#3-reuse-and-invalidate-evidence). Have the authorized root reserve and launch each assignment under the existing limits. Sequence them when only one slot is free. Do not create another pool, delegate recursively or invoke optional assessments.
 
 Check freshness before each inspection. Give each reviewer the same neutral packet and its own question. Keep reports separate until all assignments have returned or been accounted for. Preserve partial, failed or timed-out results and confirm termination or isolation before replacement. Record any missing assignment as a blocker, never as a pass.
 

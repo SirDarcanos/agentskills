@@ -1,6 +1,6 @@
 # Security and privacy compliance review
 
-Read this entire guide before inspecting the change, including areas that seem unrelated. Follow the [complete-read rule](../report.md#complete-read-rule). This assignment compares documented obligations with authorized existing evidence. It does not authorize vulnerability discovery, active testing, new service calls, access to private data or changes to the target.
+Read this entire guide before inspecting the change, including areas that seem unrelated. Follow the [complete-read rule](../report.md#complete-read-rule). Ask: which security and privacy commitments apply, and what authorized existing evidence shows whether each was met? A passing functional check alone may not demonstrate compliance. This assignment does not authorize vulnerability discovery, active testing, new service calls, access to private data or changes to the target.
 
 ## Establish what applies
 

@@ -26,9 +26,21 @@ class ReviewContract(unittest.TestCase):
 
     def test_roster_and_verdict_contract(self):
         report = (PACKAGE / 'references/report.md').read_text()
-        rows = [line.split('|')[1].strip() for line in report.splitlines()
-                if line.startswith('| ')][2:]
-        self.assertEqual(rows, ['Standards', 'Spec', 'Security'])
+        # Ignore cell padding and stop at the end of the roster table.
+        cells = [[cell.strip() for cell in line.strip().removeprefix('|').removesuffix('|').split('|')]
+                 for line in report.splitlines()]
+        start = cells.index(['Axis', 'Required when', 'Guide']) + 2  # Skip header and separator.
+        rows = []
+        for row in cells[start:]:
+            if len(row) == 1:
+                break
+            axis, condition, guide = row
+            self.assertIn(f'](reviewers/{axis.lower()}.md)', guide)
+            rows.append((axis, condition))
+        self.assertEqual(rows, [('Standards', 'Always'),
+                                ('Spec', 'Always'),
+                                ('Security', 'Always'),
+                                ('QA', 'Requested for this scope')])
         security = (PACKAGE / 'references/reviewers/security.md').read_text()
         for clause in ('existing check results', 'Missing material policy or evidence'):
             self.assertIn(clause, security)
@@ -43,9 +55,8 @@ class ReviewContract(unittest.TestCase):
         entry = (PACKAGE / 'SKILL.md').read_text()
         report = (PACKAGE / 'references/report.md').read_text()
         self.assertIn('complete-read rule', entry)
-        for role in ('standards', 'spec', 'security'):
+        for role in ('standards', 'spec', 'security', 'qa'):
             guide = f'reviewers/{role}.md'
-            self.assertIn(f']({guide})', report)
             text = (PACKAGE / 'references' / guide).read_text()
             self.assertIn('Read this entire guide before inspecting the change', text)
             self.assertIn('../report.md#complete-read-rule', text)
@@ -53,6 +64,17 @@ class ReviewContract(unittest.TestCase):
                        'stop that assignment', 'every section and listed area',
                        'retained reports too', 'changed guide', 'Return **Blocked**'):
             self.assertIn(clause, report)
+
+    def test_qa_request_survives_without_expanding_authority(self):
+        handoff = (PACKAGE / 'references/handoff.md').read_text()
+        standalone, delivery = handoff.split('**Delivery handoff:**')
+        self.assertIn('Establish independent review permission', standalone)
+        self.assertIn('A QA request is not launch permission', handoff)
+        for clause in ('original delivery grant', 'including Security and any requested QA',
+                       'do not launch an uncovered assignment',
+                       'same scope through repairs, resume and re-review'):
+            self.assertIn(clause, delivery)
+        self.assertNotIn('portable delivery grant covers Standards and Spec only', delivery)
 
     def test_reviews_are_not_repair_attempts(self):
         handoff = (PACKAGE / 'references/handoff.md').read_text()

@@ -1,6 +1,6 @@
 # Standards review
 
-Read this entire guide before inspecting the change. Follow the [complete-read rule](../report.md#complete-read-rule). Review only; do not make corrections.
+Read this entire guide before inspecting the change. Follow the [complete-read rule](../report.md#complete-read-rule). Review only; do not make corrections. Ask: what could break for a caller or become harder to maintain because of this change? Keep checking the engineering evidence even when QA also examines a particular risk.
 
 ## Project rules and ownership
 

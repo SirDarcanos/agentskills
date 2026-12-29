@@ -1,6 +1,6 @@
 # Spec review
 
-Read this entire guide before inspecting the change. Follow the [complete-read rule](../report.md#complete-read-rule). Review the agreed outcome; do not invent or approve requirements.
+Read this entire guide before inspecting the change. Follow the [complete-read rule](../report.md#complete-read-rule). Ask: does the delivered change produce each promised outcome, and only the permitted effects? Do not invent or approve requirements. A passing test that asserts a different outcome cannot settle that question.
 
 ## Agreement and scope
 
